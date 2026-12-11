@@ -10,3 +10,5 @@ __pycache__/
 BO_CHEP_THE*/
 OUTPUT-*/
 *.spec
+PRIVATE_SAVES_*/
+reports/
