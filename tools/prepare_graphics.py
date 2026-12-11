@@ -4,6 +4,7 @@ import io,json,struct,hashlib,argparse
 from PIL import Image
 from xnb_text import Reader,texture_rgba
 from project_paths import root as project_root
+from title_credit import add_credit
 
 def read_texture(path):
  b=path.read_bytes()
@@ -44,7 +45,7 @@ def premultiply(image):
  return bytes(result)
 
 def main():
- a=argparse.ArgumentParser();a.add_argument('--output',type=Path,required=True);args=a.parse_args()
+ a=argparse.ArgumentParser();a.add_argument('--output',type=Path,required=True);a.add_argument('--font-dir',type=Path);args=a.parse_args()
  root=project_root();work=root/'work'
  lock=json.loads((root/'metadata/graphics-input-lock.json').read_text())
  inputs=[]
@@ -58,7 +59,9 @@ def main():
   if base.size!=vi.size:raise ValueError('Overlay dimensions differ: '+name)
   # Content Patcher EditImage default/explicit mode is alpha overlay. The
   # complete original scene is retained below the provided translated areas.
-  merged=Image.alpha_composite(straight(base),straight(vi));out=args.output/'Minigames'/(name+'.ru-RU.xnb')
+  merged=Image.alpha_composite(straight(base),straight(vi))
+  if name=='TitleButtons' and args.font_dir:merged=add_credit(merged,args.font_dir)
+  out=args.output/'Minigames'/(name+'.ru-RU.xnb')
   out.parent.mkdir(parents=True,exist_ok=True);data=texture_rgba(*merged.size,premultiply(merged));out.write_bytes(data)
   inputs.append(dict(asset=name,dimensions=list(base.size),sha256=hashlib.sha256(data).hexdigest()))
  (args.output/'GRAPHICS-REPORT.json').write_text(json.dumps(dict(experimental=True,runtime_verified=False,files=inputs),indent=2))

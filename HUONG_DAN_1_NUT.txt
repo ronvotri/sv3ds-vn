@@ -1,4 +1,4 @@
-STARDEW 3DS VIỆT HÓA 1.0 — WINDOWS MỘT NÚT
+STARDEW 3DS VIỆT HÓA 1.0.1 — WINDOWS MỘT NÚT
 
 1. Giải nén toàn bộ ZIP, mở TAO_GAME_VIET_HOA.exe.
 2. Chọn thư mục game PC 1.6.15 và bộ dịch Kou & Luxanna 1.6.1.

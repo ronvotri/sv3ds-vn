@@ -15,13 +15,16 @@ SENTINEL=3.75
 HOOKS=[(0x1c70c0,'cmp r0, r4','width'),(0x1c7d60,'vadd.f32 s0,s0,s0','height'),(0x1c74f0,'cmp r2,#0','draw')]
 
 def assemble_hooks(start,factor):
- # Preassembled ARM/VFP templates; the Windows end-user tool needs no
+ # ARM11 MPCore has VFPv2. VMOV (immediate) is VFPv3-only and traps on
+ # hardware even though an unrestricted emulator accepts it. Use VLDR
+ # literals for BOTH the quantizer guards and the three NPC callsites.
+ # Preassembled ARM/VFPv2 templates; the Windows end-user tool needs no
  # assembler, compiler or Keystone DLL. Only B displacements and the final
  # local float literal depend on this build. ARM execution tests cover them.
  templates={
-  'width':('040050e1','026b2ded0e6ab0ee460ab4ee10faf1ee027a9f0d026bbdec040050e1038afbeacdcccc3f'),
-  'height':('000a30ee','026b2ded0e6ab0ee467ab4ee10faf1ee036a9f0d060a200e000a301e026bbdec218dfbeacdcccc3f'),
-  'draw':('000052e3','027b2ded0e7ab0ee476af4ee10faf1ee028adf0d027bbdec000052e3fc8afbeacdcccc3f')}
+  'width':('040050e1','026b2ded066a9fed460ab4ee10faf1ee027a9f0d026bbdec040050e1038afbeacdcccc3f00007040'),
+  'height':('000a30ee','026b2ded076a9fed467ab4ee10faf1ee036a9f0d060a200e000a301e026bbdec218dfbeacdcccc3f00007040'),
+  'draw':('000052e3','027b2ded067a9fed476af4ee10faf1ee028adf0d027bbdec000052e3fc8afbeacdcccc3f00007040')}
  def branch(source,target):
   delta=target-source-8
   if delta%4 or not -(1<<25)<=delta<(1<<25):raise ValueError('ARM branch out of range')
@@ -29,14 +32,19 @@ def assemble_hooks(start,factor):
  rows=[]
  for site,original,kind in HOOKS:
   expected,hexcode=templates[kind];payload=bytearray.fromhex(hexcode)
-  payload[-8:-4]=branch(start+len(payload)-8,site+4);payload[-4:]=struct.pack('<f',factor)
+  payload[-12:-8]=branch(start+len(payload)-12,site+4);payload[-8:-4]=struct.pack('<f',factor)
   rows.append(dict(site=site,start=start,kind=kind,expected=bytes.fromhex(expected),branch=branch(site,start),payload=bytes(payload)));start+=len(payload)
- return rows,bytes.fromhex('0e1ab0ee')
+ callsites=[]
+ for site,expected,purpose in SITES:
+  payload=bytes.fromhex('001a9fed')+branch(start+4,site+4)+struct.pack('<f',SENTINEL)
+  callsites.append(dict(site=site,start=start,purpose=purpose,expected=bytes.fromhex(expected),branch=branch(site,start),payload=payload))
+  start+=len(payload)
+ return rows,callsites
 
 def patch(binary,report,factor=1.6):
  if not .6<=factor<=2:raise ValueError('Unsupported experimental factor')
  if report['source_sha256']!=PIN or report['target_sha256']!=sha(binary):raise ValueError('Unverified source build')
- b=Binary(binary);rows,sentinel=assemble_hooks(b.cs,factor);tail=b''.join(r['payload'] for r in rows)
+ b=Binary(binary);rows,callsites=assemble_hooks(b.cs,factor);tail=b''.join(r['payload'] for r in rows+callsites)
  if (b.cs+len(tail)+4095)&~4095 != b.va[1]:raise ValueError('Hooks exceed existing code-page padding')
  if b.cs%4 or len(tail)%4:raise ValueError('Unaligned ARM code')
  out=bytearray(binary[:b.fo[1]])+tail+binary[b.fo[1]:]
@@ -45,10 +53,11 @@ def patch(binary,report,factor=1.6):
   value=struct.unpack_from('<I',binary,field)[0]
   if value:struct.pack_into('<I',out,field,value+len(tail))
  changes=[]
- for address,expected,reason in SITES:
+ for callsite in callsites:
+  address,expected,reason=callsite['site'],callsite['expected'],callsite['purpose']
   pos=b.fo[0]+address
-  if binary[pos:pos+4]!=bytes.fromhex(expected):raise ValueError('NPC callsite changed')
-  out[pos:pos+4]=sentinel;changes.append(dict(offset=hex(address),purpose=reason))
+  if binary[pos:pos+4]!=expected:raise ValueError('NPC callsite changed')
+  out[pos:pos+4]=callsite['branch'];changes.append(dict(offset=hex(address),purpose=reason))
  for row in rows:
   pos=b.fo[0]+row['site']
   if binary[pos:pos+4]!=row['expected']:raise ValueError('Font quantizer changed: '+row['kind'])
@@ -63,6 +72,7 @@ def patch(binary,report,factor=1.6):
  result=dict(source_sha256=sha(binary),official_source_sha256=PIN,target_sha256=sha(out),
              bitmap_factor=factor,ratio_of_prior_chat2=factor/2,private_sentinel=SENTINEL,
              code_padding_bytes_used=len(tail),original_segment_addresses_preserved=True,
+             instruction_set='ARMv6K / VFPv2; no VMOV immediate',
              shared_font_assets_changed=False,changes=changes,runtime_verified=False,release_ready=False)
  return bytes(out),result,rows
 

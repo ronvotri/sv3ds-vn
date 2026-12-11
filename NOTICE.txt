@@ -1,4 +1,4 @@
-Stardew Valley 3DS Việt hóa 1.0
+Stardew Valley 3DS Việt hóa 1.0.1
 
 Game: ConcernedApe / Eric Barone.
 Port 3DS: gonzalo-araoz, SV3DS-releases.

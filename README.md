@@ -1,6 +1,8 @@
-# Stardew Valley 3DS Việt hóa 1.0
+# Stardew Valley 3DS Việt hóa 1.0.1
 
-**[Tải bộ Windows một nút](https://github.com/ronvotri/sv3ds-vn/releases/tag/v1.0)** · [Hướng dẫn TXT](HUONG_DAN_1_NUT.txt) · [Log 1.0](LOG_CAP_NHAT_1.0.txt)
+**[Tải bộ Windows một nút](https://github.com/ronvotri/sv3ds-vn/releases/tag/v1.0.1)** · [Hướng dẫn TXT](HUONG_DAN_1_NUT.txt) · [Log hotfix](LOG_CAP_NHAT_1.0.1.txt)
+
+**Nếu bản 1.0 crash trên máy thật ở khoảng 99%, hãy dùng 1.0.1.** Dump thực tế chỉ vào lệnh `VMOV` immediate của patch cỡ chữ: đây là lệnh VFPv3, không chạy trên ARM11/VFPv2. Bản mới thay toàn bộ bằng `VLDR` literal và kiểm tra trên mô hình ARM11 MPCore. Dòng **“Việt hóa bởi Votri Valley”** nằm ngay dưới logo. Chưa xác nhận hotfix trực tiếp trên máy thật.
 
 1. Giải nén ZIP, mở **TAO_GAME_VIET_HOA.exe**.
 2. Chọn thư mục **game PC** và **bộ dịch Kou & Luxanna**; vị trí quen thuộc được tự nhận.
@@ -52,6 +54,6 @@ Lập trình viên có Windows x64, Python 3.12 và .NET SDK 6 có thể chạy 
 
 `python -m unittest discover -s tests -v`
 
-13 test đã đạt (test mã ARM cần Unicorn 2.1.2). EXE độc lập đã tạo bộ thành công, đọc lại 177 tập bằng MonoGame thật và đối chiếu khớp. ZIP có bảng SHA256 và được kiểm tra không chứa tài nguyên game.
+15 test đã đạt (test mã ARM cần Unicorn 2.1.2 và pin CPU ARM11 MPCore). Test hồi quy tái hiện lệnh cũ bị từ chối, kiểm cả ba nhánh đo/vẽ và ba điểm gọi NPC mới. EXE độc lập đã tạo bộ thành công, đọc lại 177 tập bằng MonoGame thật và đối chiếu khớp. ZIP có bảng SHA256 và được kiểm tra không chứa tài nguyên game.
 
 Game: **ConcernedApe**. Port: **gonzalo-araoz**. Nguồn dịch PC: **Kou & Luxanna**. Chuyển thể/công cụ: **Votri Valley**. Xem [ghi công](NOTICE.txt), [tương thích](COMPATIBILITY.md) và [quy trình cập nhật](UPDATE_GUIDE.md).

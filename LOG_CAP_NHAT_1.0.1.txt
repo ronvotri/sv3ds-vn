@@ -1,0 +1,12 @@
+STARDEW VALLEY 3DS VIỆT HÓA 1.0.1 — HOTFIX MÁY THẬT
+
+- Sửa crash khi font Việt bắt đầu được dùng, được người dùng báo ở 99%.
+- Dump cho thấy PC=0x003E4898 nằm tại VMOV.F32 s12,#3.75 trong hook cỡ chữ.
+- ARM11 MPCore của 3DS chỉ có VFPv2, không hỗ trợ VMOV immediate (VFPv3).
+- Thay hằng số trong cả 3 hook và 3 điểm gọi NPC bằng VLDR literal VFPv2.
+- Thêm “Việt hóa bởi Votri Valley” ngay dưới logo; giữ các phần ghi công khác.
+- Giữ cỡ chữ hội thoại 1.6, menu không đổi; không đổi cấu trúc save/data.
+
+Kiểm tra: mô hình ARM11 MPCore tái hiện lỗi lệnh cũ, chạy được các nhánh mới;
+15 test công cụ đạt. Kết quả này chưa thay thế xác nhận trực tiếp trên máy thật.
+Nguồn dịch: Kou & Luxanna. Chuyển thể/công cụ: Votri Valley.

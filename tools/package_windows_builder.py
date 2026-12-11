@@ -1,6 +1,7 @@
 """Explicit allowlist: never include Content, reference binaries or mod assets."""
 from pathlib import Path
 import hashlib,json,zipfile,sys,os,importlib.metadata
+from windows_builder import VERSION
 
 ROOT=Path(__file__).resolve().parents[1]
 def main():
@@ -12,6 +13,7 @@ def main():
         'Support/bridge/ContentBridge.exe':stage/'Support/bridge/ContentBridge.exe'}
  for p in sorted((stage/'Support/metadata').glob('*.json')):
   files['Support/metadata/'+p.name]=p
+ for p in ROOT.glob('LOG_CAP_NHAT_*.txt'):files[p.name]=p
  dotnet=Path(os.environ.get('DOTNET_ROOT',str(Path(os.environ.get('ProgramFiles','C:/Program Files'))/'dotnet')))
  licenses=[Path(sys.base_prefix)/'LICENSE.txt',dotnet/'LICENSE.txt',dotnet/'ThirdPartyNotices.txt']
  for package in ['Pillow','pyinstaller']:
@@ -22,7 +24,7 @@ def main():
  for index,p in enumerate(p for p in licenses if p.is_file()):
   files[f'Support/Notices/{index:02d}-{p.parent.name}-{p.stem}.txt']=p
  manifest={name:hashlib.sha256(p.read_bytes()).hexdigest() for name,p in files.items()}
- dest=ROOT/'DELIVERY/Stardew-3DS-VN-1.0-WINDOWS-1-NUT.zip';dest.parent.mkdir(exist_ok=True)
+ dest=ROOT/f'DELIVERY/Stardew-3DS-VN-{VERSION}-WINDOWS-1-NUT.zip';dest.parent.mkdir(exist_ok=True)
  with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
   for name,p in files.items():z.write(p,name)
   z.writestr('Support/CONTENTS-SHA256.json',json.dumps(manifest,indent=2,ensure_ascii=False))

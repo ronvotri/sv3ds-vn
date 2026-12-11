@@ -8,7 +8,7 @@ import prepare_candidate,prepare_graphics,prepare_native_ui,extract_native_ui,au
 from patch_dialogue_fraction import patch as fractional_patch
 
 PIN=prepare_native_ui.PIN
-VERSION='1.0'
+VERSION='1.0.1'
 UPSTREAM='https://github.com/gonzalo-araoz/SV3DS-releases/releases/download/v0.1.212/sdv3ds.3dsx'
 
 def support_root():
@@ -129,7 +129,7 @@ def build(game,mod,output,upstream=None,progress=lambda n,s:None,keep_work=False
    for name in ['Intro','jojacorps','TitleButtons']:
     bridge_run(['raw',game/f'Content/Minigames/{name}.xnb',work/(name+'-original-raw.xnb')])
    graphics=work/'graphics'
-   run_module(prepare_graphics,['--output',graphics],log)
+   run_module(prepare_graphics,['--output',graphics,'--font-dir',mod/'assets/Content/Fonts/Font-Vi'],log)
    shutil.copytree(graphics/'Minigames',overlay/'Minigames',dirs_exist_ok=True)
    progress(54,'Áp giao diện Việt và cỡ chữ hội thoại…')
    run_module(extract_native_ui,[],log);run_module(prepare_native_ui,[],log)
@@ -153,18 +153,18 @@ def build(game,mod,output,upstream=None,progress=lambda n,s:None,keep_work=False
    report=dict(tool_version=VERSION,upstream='0.1.212',upstream_sha256=PIN,
                game_data_bundled_with_tool=False,source_inputs_modified=False,user_saves_copied=False,
                native_ui=native_report['coverage'],chat_size=chat_report,
-               note='1.0: bảng giao diện đã dịch đủ; không đồng nghĩa đã chơi xuyên suốt toàn bộ game. Kết quả chứa dữ liệu của người dùng, không đăng lại.')
+               note=f'{VERSION}: bảng giao diện đã dịch đủ; không đồng nghĩa đã chơi xuyên suốt toàn bộ game. Kết quả chứa dữ liệu của người dùng, không đăng lại.')
    (output/'THONG_TIN_BAN_TAO.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
    guide=('1. Chép thư mục 3ds trong bộ này vào gốc thẻ SD.\n'
           '2. Mở Homebrew Launcher -> sdv3ds.\n'
           '3. Chọn Tiếng Việt (ô Russian/Русский), bật âm thanh, bấm A.\n'
           '4. Cắm sạc, chờ game chuyển đổi dữ liệu.\n'
-          'Bản 1.0 dùng Homebrew Launcher (3DSX), không cài bằng FBI.\n'
+          f'Bản {VERSION} dùng Homebrew Launcher (3DSX), không cài bằng FBI.\n'
           'Không đăng lại bộ kết quả này: nó chứa dữ liệu game của bạn.\n')
    (output/'CHEP_VAO_THE.txt').write_text(guide,encoding='utf-8-sig')
    log.write(json.dumps(report,ensure_ascii=False,indent=2)+'\n');log.flush()
   shutil.copy2(logpath,output/'LOG.txt');finished=True
-  progress(100,'Đã tạo xong bộ chép thẻ Việt hóa 1.0.')
+  progress(100,f'Đã tạo xong bộ chép thẻ Việt hóa {VERSION}.')
   return output,report
  except Exception as e:
   raise RuntimeError(f'{e}\n\nLog: {logpath}') from e
@@ -202,7 +202,7 @@ def gui():
  ttk.Button(panel,text='Nếu không tự tải được port gốc…',command=toggle).pack(anchor='w',pady=(0,8))
  ttk.Entry(advanced,textvariable=port).pack(side='left',fill='x',expand=True)
  ttk.Button(advanced,text='Chọn tệp…',command=choose_port).pack(side='right')
- updates=queue.Queue();state=tk.StringVar(value='Việt hóa 1.0 • Không kèm game • Mở bằng Homebrew Launcher');bar=ttk.Progressbar(panel,maximum=100)
+ updates=queue.Queue();state=tk.StringVar(value=f'Việt hóa {VERSION} • Không kèm game • Mở bằng Homebrew Launcher');bar=ttk.Progressbar(panel,maximum=100)
  def start():
   if not game.get() or not mod.get():messagebox.showinfo('Chọn nguồn','Chọn game PC và bộ dịch trước nhé.',parent=app);return
   base=Path(sys.executable).resolve().parent if getattr(sys,'frozen',False) else support_root().parent
@@ -225,7 +225,7 @@ def gui():
      main_button.config(state='normal');state.set('Chưa tạo xong. Nguồn gốc vẫn được giữ nguyên.');messagebox.showerror('Chưa tạo được',event[1],parent=app)
     else:
      main_button.config(state='normal');out=event[1];state.set(f'Xong: {out.name} — chép thư mục 3ds vào thẻ.')
-     messagebox.showinfo('Đã tạo xong Việt hóa 1.0',f'Kết quả: {out}\n\nChép thư mục 3ds vào gốc thẻ SD.\nMở Homebrew Launcher -> sdv3ds.',parent=app);os.startfile(out)
+     messagebox.showinfo(f'Đã tạo xong Việt hóa {VERSION}',f'Kết quả: {out}\n\nChép thư mục 3ds vào gốc thẻ SD.\nMở Homebrew Launcher -> sdv3ds.',parent=app);os.startfile(out)
   except queue.Empty:pass
   app.after(150,poll)
  main_button=ttk.Button(panel,text='TẠO BỘ CHÉP THẺ',command=start);main_button.pack(fill='x',pady=(3,12))
