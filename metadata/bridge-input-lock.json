@@ -1,0 +1,10 @@
+[
+  {
+    "file": "MonoGame.Framework.dll",
+    "sha256": "92e5423a5d002b399de4369e483577007274c5634745f5414fd508981b7494de"
+  },
+  {
+    "file": "StardewValley.GameData.dll",
+    "sha256": "9c03497c2d2ac24c94e2f25b3c2fc39ecde1bc97341e514c5f9fdcc1e759cb81"
+  }
+]

@@ -1,0 +1,1873 @@
+{
+  "schema": 1,
+  "sv3ds": "0.1.212",
+  "data_format": 168,
+  "pc": "1.6.15.24356",
+  "translation_pack": "Kou.ViethoaSV 1.6.1",
+  "translation": [
+    {
+      "file": "content.json",
+      "size": 16253,
+      "sha256": "297192fbde4e8faa8fd4bfee595b5455d0834d28a6b8ef0d2d9db3aea15cdafd"
+    },
+    {
+      "file": "Hướng dẫn sử dụng mod việt hóa.txt",
+      "size": 1598,
+      "sha256": "0b63a69f888b95462dde6dfdcc1aa639b2ccefb7e0fe3c39c0252aae4dae9eb9"
+    },
+    {
+      "file": "manifest.json",
+      "size": 402,
+      "sha256": "895600e3bd105f5d97c2f7624ea1dd842edf9b74a3ce24539577317eab004b91"
+    },
+    {
+      "file": "i18n/vi.json",
+      "size": 2919,
+      "sha256": "51ab8070a0ef1ed0bdcc89405ac464307b7b3664e853f1b92b59c1fa5e7e9e72"
+    },
+    {
+      "file": "assets/Content/Data/Achievements_vi.xnb",
+      "size": 1524,
+      "sha256": "b91f7ae80134bff1c800e4b07cc531e785527dc366fe3beb531b141c15f910b6"
+    },
+    {
+      "file": "assets/Content/Data/Boots_vi.xnb",
+      "size": 1290,
+      "sha256": "4d8bdb7d0ad1278f8b71f1d7d23b74d3699dca8e527820ee0e9c442d7b262584"
+    },
+    {
+      "file": "assets/Content/Data/Bundles_vi.xnb",
+      "size": 1476,
+      "sha256": "64eae2a6fa613b3bb437b96bb643a0cb205f6179d3c70570964b417beb28e65c"
+    },
+    {
+      "file": "assets/Content/Data/EngagementDialogue_vi.xnb",
+      "size": 1880,
+      "sha256": "1ca689229cd97ebd4ff298efaac3ce28c2fa28229db57c44915ac0dd5fc116df"
+    },
+    {
+      "file": "assets/Content/Data/ExtraDialogue_vi.xnb",
+      "size": 36802,
+      "sha256": "087c78f6f2294267127dd2e5ee1814c89055c03827d2a3f3864a9252b3b85081"
+    },
+    {
+      "file": "assets/Content/Data/hats_vi.xnb",
+      "size": 13749,
+      "sha256": "d3a0ef739e54594e878e905629ec2794f333be11454f2851c546846c26383976"
+    },
+    {
+      "file": "assets/Content/Data/mail_vi.xnb",
+      "size": 19664,
+      "sha256": "463978770ab999825e87a1d6ca1f9177365bea8d858b83d7b160f3fbd38e85a2"
+    },
+    {
+      "file": "assets/Content/Data/Monsters_vi.xnb",
+      "size": 2132,
+      "sha256": "3f74398292520bebe9cd65bd2333c4528c7c853a43fc6a310c7077dff734b7a3"
+    },
+    {
+      "file": "assets/Content/Data/NPCGiftTastes_vi.xnb",
+      "size": 5426,
+      "sha256": "c888b81e5570c0bae2ea927ec6d09ca605791873067f6256ef2fa92a14b47203"
+    },
+    {
+      "file": "assets/Content/Data/Quests_vi.xnb",
+      "size": 7712,
+      "sha256": "03596e0557b64f813756a6e9aade9378f7b9da1e687633f9befd9771bdc59cb3"
+    },
+    {
+      "file": "assets/Content/Data/SecretNotes_vi.xnb",
+      "size": 5930,
+      "sha256": "0c333196e59dc8cc000a0379426052a6e0f2ab52a98876716790c0cac9119bac"
+    },
+    {
+      "file": "assets/Content/Fonts/SmallFont_vi.xnb",
+      "size": 246401,
+      "sha256": "5e62a76baab9b12e4b4c93716f860d4d9f6e90f8bc351bf12fda01d4aa554a7d"
+    },
+    {
+      "file": "assets/Content/Fonts/SmallFont_vi1.xnb",
+      "size": 246401,
+      "sha256": "3f01cc7e8bb80d97d6ce6c478e442ec4243da824a05acbd03183c3e9329e1b3b"
+    },
+    {
+      "file": "assets/Content/Fonts/SpriteFont1_vi.xnb",
+      "size": 569985,
+      "sha256": "e78af507589d10524edc6f832b1c157920e0fe3b30d94c483cc42e45dcc58170"
+    },
+    {
+      "file": "assets/Content/Fonts/SpriteFont1_vi1.xnb",
+      "size": 569985,
+      "sha256": "6b90a95fbaac4cbca42eb210c3c58647d7f99cb5f6f32003c70c0d5815c150fd"
+    },
+    {
+      "file": "assets/Content/LooseSprites/Billboard_vi.xnb",
+      "size": 3018,
+      "sha256": "01133a573712552e13bd5365ddb664bf14adacf7c34b4b0e0a20911a26027d5c"
+    },
+    {
+      "file": "assets/Content/LooseSprites/ControllerMaps_vi.xnb",
+      "size": 51238,
+      "sha256": "a5d60778754769db973db307a6cb86e1b7b139234252855fc20b58eb67491328"
+    },
+    {
+      "file": "assets/Content/LooseSprites/Cursors_vi.xnb",
+      "size": 9020,
+      "sha256": "cc4383821ac375f7b1c95c4e3536ead1db77a879a7858f0acab49f35a26f1109"
+    },
+    {
+      "file": "assets/Content/LooseSprites/Cursors_vi1.xnb",
+      "size": 11432,
+      "sha256": "f028b0bc081e59a3dc5c01a5a2eb378bd65824be05bd526f10c8beb16da18171"
+    },
+    {
+      "file": "assets/Content/LooseSprites/Cursors_vi2.xnb",
+      "size": 11972,
+      "sha256": "7c58c28778305f328c05408d661006dabfc713edd727f98a41efebeb23c64e0d"
+    },
+    {
+      "file": "assets/Content/LooseSprites/CustomButton_vi.xnb",
+      "size": 2632,
+      "sha256": "48f8611773a331a30bca135597448b5680350256e73b05a7a032455006247beb"
+    },
+    {
+      "file": "assets/Content/LooseSprites/JojaCDForm_vi.xnb",
+      "size": 3018,
+      "sha256": "404da9509ff016f4311157581147f87330a9bc34c338ae54f6ae48452ed829bb"
+    },
+    {
+      "file": "assets/Content/LooseSprites/JunimoNote_vi.xnb",
+      "size": 1428,
+      "sha256": "2c004a1c49a17ebd5da3bac8ab8648e35285d33d7bd4f1ec385f3cc67763c70b"
+    },
+    {
+      "file": "assets/Content/LooseSprites/MobileAtlas_manually_made_vi.xnb",
+      "size": 2340,
+      "sha256": "bfb4b712f9f90d00680b28a4ee9eaad17387c422b05d1024ed3f871f898436de"
+    },
+    {
+      "file": "assets/Content/LooseSprites/Movies_vi.xnb",
+      "size": 96536,
+      "sha256": "834bbb39e5931abaff23be2f59ea989fbeb7b6894e6417413a9eb614255c8bd1"
+    },
+    {
+      "file": "assets/Content/Maps/bathhouse_tiles_vi.xnb",
+      "size": 624,
+      "sha256": "7e153c6780bed3f5c6145be677d312a1ddab20a0172a748b2c16b0cb996d5740"
+    },
+    {
+      "file": "assets/Content/Maps/coopTiles_vi.xnb",
+      "size": 530,
+      "sha256": "3345fbbc1f6cc0ebaaed87eb149d3bf3e0e2e96e258d2530f5312193fd99c5fb"
+    },
+    {
+      "file": "assets/Content/Maps/DesertTiles_vi.xnb",
+      "size": 1232,
+      "sha256": "29a4cdbc444558bfd86cf4723542202dfd49d4eea401599452930ca2e63a5043"
+    },
+    {
+      "file": "assets/Content/Maps/desert_festival_tilesheet_vi.xnb",
+      "size": 1840,
+      "sha256": "803eef43879aa7a20f10cdd3a82a2444e8d6d70400a29d2edf577134ec1e32df"
+    },
+    {
+      "file": "assets/Content/Maps/fall_beach_vi.xnb",
+      "size": 1012,
+      "sha256": "348d3dc5b2065499c39c9c6c72df65af87b54cf1aff339593b29744c78158802"
+    },
+    {
+      "file": "assets/Content/Maps/fall_outdoorsTileSheet_vi.xnb",
+      "size": 2774,
+      "sha256": "e417546959978e7b7a96ac0f5ea32fb7c8da9cffc4f889b2311283755d54403d"
+    },
+    {
+      "file": "assets/Content/Maps/fall_town_vi.xnb",
+      "size": 10036,
+      "sha256": "f4aa19ca2f2102bc8b679e8f4e7af9726519253af9a941a06a8813660c39fc4f"
+    },
+    {
+      "file": "assets/Content/Maps/Festivals_vi.xnb",
+      "size": 3138,
+      "sha256": "e7800e18054ed363d5f71d10840b8ea69a1fadc9043d4a2b1cdf23061404325c"
+    },
+    {
+      "file": "assets/Content/Maps/samshowtiles_vi.xnb",
+      "size": 588,
+      "sha256": "9711a3e79c63e24a1925b2e570443b2f098527da9b5f064247d684a605935eff"
+    },
+    {
+      "file": "assets/Content/Maps/spring_beach_vi.xnb",
+      "size": 1016,
+      "sha256": "9ddbd3e7bce0dc78da05d4e946c2d3c299cc20a8e71edf8f269699ff364d5bef"
+    },
+    {
+      "file": "assets/Content/Maps/spring_outdoorsTileSheet_vi.xnb",
+      "size": 2774,
+      "sha256": "e417546959978e7b7a96ac0f5ea32fb7c8da9cffc4f889b2311283755d54403d"
+    },
+    {
+      "file": "assets/Content/Maps/spring_town_vi.xnb",
+      "size": 10242,
+      "sha256": "df63f9940205522cad7464688736f01237b08aec7f6c49ff0f04dde9fce06112"
+    },
+    {
+      "file": "assets/Content/Maps/summer_beach_vi.xnb",
+      "size": 1016,
+      "sha256": "9ddbd3e7bce0dc78da05d4e946c2d3c299cc20a8e71edf8f269699ff364d5bef"
+    },
+    {
+      "file": "assets/Content/Maps/summer_outdoorsTileSheet_vi.xnb",
+      "size": 2780,
+      "sha256": "af239a7099d677e2073f39adc2d5f93b0843fbd0ca80a208285bae7ddb3dee8c"
+    },
+    {
+      "file": "assets/Content/Maps/summer_town_vi.xnb",
+      "size": 10196,
+      "sha256": "2cc3eab9c6e842d8b11d0ce5d485a9b300286a35ceee8b7941a5d48170ed1aae"
+    },
+    {
+      "file": "assets/Content/Maps/townInterior_vi.xnb",
+      "size": 4688,
+      "sha256": "a58425a5cd996c9a59e7a8d8619e3331737e7eb4af708a98ff4caa9b11bacdce"
+    },
+    {
+      "file": "assets/Content/Maps/winter_beach_vi.xnb",
+      "size": 1016,
+      "sha256": "9ddbd3e7bce0dc78da05d4e946c2d3c299cc20a8e71edf8f269699ff364d5bef"
+    },
+    {
+      "file": "assets/Content/Maps/winter_outdoorsTileSheet_vi.xnb",
+      "size": 2802,
+      "sha256": "887f2a4ca2f5e36b3e5222f154692a529b741e0f260e9e414cbbf5c87ac18299"
+    },
+    {
+      "file": "assets/Content/Maps/winter_town_vi.xnb",
+      "size": 10018,
+      "sha256": "70ab67a2aacd086a709be357e40116857f0dd1807cafa587fe0ae83a8556911d"
+    },
+    {
+      "file": "assets/Content/Minigames/Intro_vi.xnb",
+      "size": 1120,
+      "sha256": "e935d039f8bacab418fe4b4f4ad0dcd66b44cc1334f045a26fc710fc586216fc"
+    },
+    {
+      "file": "assets/Content/Minigames/jojacorps_vi.xnb",
+      "size": 274856,
+      "sha256": "c48055497bd2a73a07179fa70a108aa5417ca22f6ea43ac436e40ed5e5974315"
+    },
+    {
+      "file": "assets/Content/Minigames/TitleButtons_vi.xnb",
+      "size": 7460,
+      "sha256": "ca0aee27d48528c54e80a65c2780bcd6ae4d0ee354c5e2ab98c760bbf2d9d950"
+    },
+    {
+      "file": "assets/Content/Minigames/Xb1ProfileButton_vi.xnb",
+      "size": 2126,
+      "sha256": "7d9d082952c86e563ff5cc0aed3286cdba5308633c554225a673311f15838c1d"
+    },
+    {
+      "file": "assets/Content/Strings/1_6_Strings_vi.xnb",
+      "size": 20548,
+      "sha256": "b9ab8464e8828b0e677dd6440a95c7bd3b7e1ef46961a3b905098a7e16d0bcd9"
+    },
+    {
+      "file": "assets/Content/Strings/animationDescriptions_vi.xnb",
+      "size": 1294,
+      "sha256": "1a8482b7e901ba7ebd42e3f8ac0058a7e9eb6d6d99dd5283a7500d069fbfbd74"
+    },
+    {
+      "file": "assets/Content/Strings/BigCraftables_vi.xnb",
+      "size": 7074,
+      "sha256": "9b473fb0bbb12dbf767e83d3975e07d7164d4aa811de0db24f395e697264ff8d"
+    },
+    {
+      "file": "assets/Content/Strings/Buildings_vi.xnb",
+      "size": 2024,
+      "sha256": "88951b6b25e1b908ad9eb9aea6c5550b156e93ba5624842ea48f55473613acdd"
+    },
+    {
+      "file": "assets/Content/Strings/BundleNames_vi.xnb",
+      "size": 642,
+      "sha256": "e68d57c63c6909e64e9e8dd4415ca22287c3e60148e64aa9d21765a865d03546"
+    },
+    {
+      "file": "assets/Content/Strings/Characters_vi.xnb",
+      "size": 7612,
+      "sha256": "bdd01d37ea7ef9be8ed4cfabbff80fd64f4c0a0583e2feff58e2801c5530e918"
+    },
+    {
+      "file": "assets/Content/Strings/credits_vi.xnb",
+      "size": 1400,
+      "sha256": "5eec77f68024579bfe54b0a1119727bb54db7420224e35e517a25ee595c00ba0"
+    },
+    {
+      "file": "assets/Content/Strings/EnchantmentNames_vi.xnb",
+      "size": 572,
+      "sha256": "292bc6004633b13dcf81087f09eea1feb7eae224f751b1d5c93fbfcee2133eb3"
+    },
+    {
+      "file": "assets/Content/Strings/Events_vi.xnb",
+      "size": 1100,
+      "sha256": "2b18e5e58e4ddf729baf059b38304423c15554dba39b096e6dbade8d85231d16"
+    },
+    {
+      "file": "assets/Content/Strings/FarmAnimals_vi.xnb",
+      "size": 1064,
+      "sha256": "3e518211bc63106a10fc3d8b6e59a6ec25d2295387a22dd17b6dc7d05177df3b"
+    },
+    {
+      "file": "assets/Content/Strings/Furniture_vi.xnb",
+      "size": 8546,
+      "sha256": "96c0b597de5e52eee0251ca2213e7496e59816d63d9d80a364965467e2e758d6"
+    },
+    {
+      "file": "assets/Content/Strings/Lexicon_vi.xnb",
+      "size": 882,
+      "sha256": "39c9d715baea14e79f6443bb2ea6a3aa1e46f25ffa7dbbe1f7433744d3a98123"
+    },
+    {
+      "file": "assets/Content/Strings/Locations_vi.xnb",
+      "size": 16946,
+      "sha256": "68ad9ad64783226d9207360c24807c53fcc7a855bf8c93832c1e2a640bcd2cb9"
+    },
+    {
+      "file": "assets/Content/Strings/MovieConcessions_vi.xnb",
+      "size": 1710,
+      "sha256": "5483d06a1f7f95c04f8b02266454fcd8e6ad98e675060f389d5696ae93f3cdce"
+    },
+    {
+      "file": "assets/Content/Strings/MovieReactions_vi.xnb",
+      "size": 9728,
+      "sha256": "a6c574bcccfd3e9de0bdce206ee489934f25fc400ec5c52829898875e892cbc3"
+    },
+    {
+      "file": "assets/Content/Strings/Movies_vi.xnb",
+      "size": 4326,
+      "sha256": "9b8c778fb789face29836941576aae1f578c2884582dd8981e979c121e592106"
+    },
+    {
+      "file": "assets/Content/Strings/Notes_vi.xnb",
+      "size": 6532,
+      "sha256": "4de3da367c3bf30aa41dd346b045e7a4ed2c098707c5416a6275d734dfbf6af6"
+    },
+    {
+      "file": "assets/Content/Strings/NPCNames_vi.xnb",
+      "size": 676,
+      "sha256": "472832ddae744d1f75d19f731ab7fede6bb9693fb86385478d3f271278a7b3c3"
+    },
+    {
+      "file": "assets/Content/Strings/Objects_vi.xnb",
+      "size": 32028,
+      "sha256": "b2633bb6a3f3db9fe8837f7167f8e8978ab0cd5c33440410bdf13c3ffd8e293a"
+    },
+    {
+      "file": "assets/Content/Strings/Pants_vi.xnb",
+      "size": 1154,
+      "sha256": "e0f18f8401cbd734d0c8afc85f3a90e3b041bcc87a63d96ff69eb34d01b717cb"
+    },
+    {
+      "file": "assets/Content/Strings/Quests_vi.xnb",
+      "size": 342,
+      "sha256": "647d1c3a413903993ffc33b4a3d2c2fd358c352189c4102c0e2825a06cd5503f"
+    },
+    {
+      "file": "assets/Content/Strings/Shirts_vi.xnb",
+      "size": 8016,
+      "sha256": "b65be06cd8c2717eafe426075890fd4971e3dd217899afa4d8b15e5928452f80"
+    },
+    {
+      "file": "assets/Content/Strings/SimpleNonVillagerDialogues_vi.xnb",
+      "size": 2118,
+      "sha256": "2f23be5821b99dadb94697bbaaf141eb90bd473285d937a0c57ed9747df4b26a"
+    },
+    {
+      "file": "assets/Content/Strings/SpecialOrderStrings_vi.xnb",
+      "size": 5076,
+      "sha256": "c9382094ed9dd014afe2ae783ef3f9dd4ff30744fc63a8b7cc1bcac74826a11a"
+    },
+    {
+      "file": "assets/Content/Strings/SpeechBubbles_vi.xnb",
+      "size": 1710,
+      "sha256": "4d10c4b6b33f02d1febfc751fb888296020f17da524cbf35c2d9e73fad3e6963"
+    },
+    {
+      "file": "assets/Content/Strings/StringsFromCSFiles_vi.xnb",
+      "size": 34634,
+      "sha256": "a3cd3d5850ef635e811ec068f03b80bd9091852ebf4d76be80abe427b2822e0a"
+    },
+    {
+      "file": "assets/Content/Strings/StringsFromMaps_vi.xnb",
+      "size": 12010,
+      "sha256": "2e60e03a01a3d2f87075639df7e439a4941b87880b4288cabbc2e95b909a04ce"
+    },
+    {
+      "file": "assets/Content/Strings/Tools_vi.xnb",
+      "size": 1416,
+      "sha256": "80495afea659cd4a252aab8891c0575f14f740c4c8552b7c83394388e5027d98"
+    },
+    {
+      "file": "assets/Content/Strings/UI_vi.xnb",
+      "size": 20420,
+      "sha256": "827976cbb37b3f1933d38e89da13c8195ac4756271bc3fa140ef8db39ba719e3"
+    },
+    {
+      "file": "assets/Content/Strings/Weapons_vi.xnb",
+      "size": 3380,
+      "sha256": "407c2854a7caa187680933e70e74749e67ee013ced64b1c3b4ea44d54e746b91"
+    },
+    {
+      "file": "assets/Content/Strings/WorldMap_vi.xnb",
+      "size": 634,
+      "sha256": "0b1d76c3e6b654c495c41ec5d15eb8499cab2068bd181e9ce6005adc1e955b31"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Abigail_vi.xnb",
+      "size": 8722,
+      "sha256": "3b5906d0dc6cff7a513a8527e366b62544c1ea34d6ea9d04ec8212dd0c843062"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Alex_vi.xnb",
+      "size": 7530,
+      "sha256": "a05b4bef907604b41716860cb22e4f2b31fe3f80a7fefa0d0195fee966cc2308"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Caroline_vi.xnb",
+      "size": 3718,
+      "sha256": "9018c4e5649b875f2a8f8eca62f3651c3ce609c7df20ce5884a307916b017d55"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Clint_vi.xnb",
+      "size": 3506,
+      "sha256": "8a286ebfaa931ab37712444dc68bd6c638f25bdc1f5140cf4eae1ff43fac87a0"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Demetrius_vi.xnb",
+      "size": 4272,
+      "sha256": "86bef10d5c29736fdf315297122948e572d184391da2769e9c063019b2b06c2e"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Dwarf_vi.xnb",
+      "size": 2056,
+      "sha256": "f3d3b785f8d02e7606724b0ebeda594beee895e46504ff0b924774ef745fbb2e"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Elliott_vi.xnb",
+      "size": 5686,
+      "sha256": "51c0f07eb58fe75ccf427d386a57b17b33249a516f15125eb55a1fdd83d5a692"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Emily_vi.xnb",
+      "size": 6848,
+      "sha256": "3273c15a6c8c1f2dd946d9a3c23c19bb530a1d482d74188daceaf592c97401f0"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Evelyn_vi.xnb",
+      "size": 3514,
+      "sha256": "2418f3fd03c2ace7d08772de2aa92db2bc8ef57faf0e6e7c14bc24deca59bb74"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/George_vi.xnb",
+      "size": 2962,
+      "sha256": "030097fb6d3445fa15ffe080e95a6d8118656d3b6785b02aa7c6084fcd4fc6fa"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Gil_vi.xnb",
+      "size": 334,
+      "sha256": "72a6f9fc366e2de6fa992fe1ce4985930017707dccc070c4177c9bfb60890342"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Gus_vi.xnb",
+      "size": 3054,
+      "sha256": "ac34a71043f9cb7c2f2c9122c62b55ba9d5e4454aa7bac2f3374d2c71d5b258a"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Haley_vi.xnb",
+      "size": 7214,
+      "sha256": "1a5990c264d65002be2f7645a2467cced2fe9813fb043e77ad76a41d32d81a3a"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Harvey_vi.xnb",
+      "size": 4690,
+      "sha256": "8d98ec817bcfa8e00e5327990c6b1aec273c1471434cbe125cdffc2ea3fb4cc0"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Jas_vi.xnb",
+      "size": 2114,
+      "sha256": "cebc9009413a7aedde1a4beb7c7f89dc6bc5253653f8e8c930e2f541c8d7f70a"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Jodi_vi.xnb",
+      "size": 4296,
+      "sha256": "79a2280eff291931896a4e3895c0d5c5e2b562c61d7874b0c6577270daafa240"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Kent_vi.xnb",
+      "size": 2636,
+      "sha256": "048e047f3f50d0ee44d5c8e99ef0b32c996299e3bbd05ebed22dd2615769a769"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Krobus_vi.xnb",
+      "size": 2270,
+      "sha256": "328ddced1f0e97d29e599daf95af1b6f9fe2cff7487c6901c78962101f5defa5"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Leah_vi.xnb",
+      "size": 6416,
+      "sha256": "1bf4092d6a761995ed0dbe6ca61efec9f4846a7e893e3656d50b1bac272af7a1"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/LeoMainland_vi.xnb",
+      "size": 2202,
+      "sha256": "3b8e5886ce57e6ed9eca6b9e650ca6828c4c6b3e5a001cee9bfe6b1a17dc9cc7"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Leo_vi.xnb",
+      "size": 1162,
+      "sha256": "0888561eb52c29c6b840ac885cc2129f2e7b255717f04b8bba264baac6e392e3"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Lewis_vi.xnb",
+      "size": 5212,
+      "sha256": "f0ace3d9f5f9f705f4cf6daf9fffd3971432fc9bb781f74a1fdf4dff24132d4b"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Linus_vi.xnb",
+      "size": 3852,
+      "sha256": "0131f477465455395a60a00c6b9cf9bd174f29288c6d3b13ef17d3279aa4e13f"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Marnie_vi.xnb",
+      "size": 3076,
+      "sha256": "eeb2a1b069cb2e8bae3f1a849933ef36939d69883a75de3c94bcf879a3628a83"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueAbigail_vi.xnb",
+      "size": 4444,
+      "sha256": "cceec2fdb20bbbab21b0c38940f25f528e2ddf3c76b6513affcfae95d5d07c05"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueAlex_vi.xnb",
+      "size": 3028,
+      "sha256": "31636a880a9d897542c187556464891ea50c0b4d3e01b24776823c3f60920eef"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueElliott_vi.xnb",
+      "size": 4046,
+      "sha256": "e7c448c43fc9b5e310ea7a429ef4a0b1e3ddfd3091b4d5c033d4ef90024c5d30"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueEmily_vi.xnb",
+      "size": 3780,
+      "sha256": "59562b583d6016f97346d131674ca13e53ca8ead961ec73c85fd192d3001fda9"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueHaley_vi.xnb",
+      "size": 2924,
+      "sha256": "0428e0657deec395ecfd22c47d3a80c91f2edd36a18f198dd9e55ca4d5886eb8"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueHarvey_vi.xnb",
+      "size": 3812,
+      "sha256": "2136828564a41c8b3eefda648a7250c05fdc917a607cf87f2b2facc09f6bec34"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueKrobus_vi.xnb",
+      "size": 4226,
+      "sha256": "34b6333098f4915c6f00625facaa59a334004c97401363c136987fafee5d45bd"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueLeah_vi.xnb",
+      "size": 4108,
+      "sha256": "f469cf71d148b1b56329950122b8412d7c3b4668d0b3c1c5495cb22e34f07851"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueMaru_vi.xnb",
+      "size": 3800,
+      "sha256": "49401f8c77cdd2605ce394a2dc7423f6dbe18f0b15b96a6488b83045d4e96ec0"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialoguePenny_vi.xnb",
+      "size": 3636,
+      "sha256": "317f136b937c04ead567f7eb9d5186b895e9f2b77420537514edfd6694f12b0b"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueSam_vi.xnb",
+      "size": 3718,
+      "sha256": "ca3f82313830feaa37b79a3d0eb1d996aab72152ebdb2145906adebe714b3126"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueSebastian_vi.xnb",
+      "size": 4672,
+      "sha256": "b6f6b487ddd58c0a6015366ab9b1a0e6b444eeb9cb7bf916cbdaa5aab1103d84"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogueShane_vi.xnb",
+      "size": 3866,
+      "sha256": "2f276b2943674db62146c32458d7769749f86ff209344492a5f66fc37623fbfd"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/MarriageDialogue_vi.xnb",
+      "size": 10288,
+      "sha256": "dffa2bb2683fb96ce7882e15680086f36da161a966ced22a64259d49d1f661e2"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Maru_vi.xnb",
+      "size": 6652,
+      "sha256": "f42147cd773687937e0097ff94915d1392da8cdf5f53ba32caa2dd8d26861d75"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Mister Qi_vi.xnb",
+      "size": 1524,
+      "sha256": "eec380f890a783135ddd6acf4c9546c6a1419b97ad47004f4975e9aa6b145579"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Pam_vi.xnb",
+      "size": 4948,
+      "sha256": "975c500d6a2955e82f93290151fcdc0e4393689c4198548b1d31eec53dcbc670"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Penny_vi.xnb",
+      "size": 6854,
+      "sha256": "ad1506b8f9240b0ce8ad626cbb3ab55b22fcc71cfd3df2a926e176f0ddf79b0a"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Pierre_vi.xnb",
+      "size": 4368,
+      "sha256": "b3a7ebd6a00a06d16a2e7eaffdc6f89a6909a43bf73584d7d372f490c21b63f0"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/rainy_vi.xnb",
+      "size": 2182,
+      "sha256": "473cbae2663771638c1774782763939d0824287e11eb151c6171093e0b69720f"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Robin_vi.xnb",
+      "size": 4314,
+      "sha256": "4c2f0fba7d8dd35473371755a84d2228dfa218ca62352ea7e992f6c04e1cd52c"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Sam_vi.xnb",
+      "size": 7132,
+      "sha256": "d27788f0e68591dae3a78debe65a612f25915b7b7173ee740629da73cc510977"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Sandy_vi.xnb",
+      "size": 2338,
+      "sha256": "3f5191e10b6dd4d51331f30942c04c16c1f445e1c18756a0f662a109d9309b6f"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Sebastian_vi.xnb",
+      "size": 7164,
+      "sha256": "dcc65ad9e71202003c4a1fc87c9b2d1a20b251e314061b3b328a601a5b08aeea"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Shane_vi.xnb",
+      "size": 4252,
+      "sha256": "18a261924d4646fd80cb68287854cebef45dc370f4ae81afc33dd6ef1be7a5ba"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Vincent_vi.xnb",
+      "size": 1704,
+      "sha256": "44081166604e59a2a1260d6022f3fa6f5e7c25b4f2a66b4941886839d38460ab"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Willy_vi.xnb",
+      "size": 3752,
+      "sha256": "4a9637d890d596592f4576dc475910efab3189759092700bc5b355a808426a7f"
+    },
+    {
+      "file": "assets/Content/Characters/Dialogue/Wizard_vi.xnb",
+      "size": 2300,
+      "sha256": "bf2adddfe1f39832852b66ba50939d8305c767e21f606a11872a61866509b823"
+    },
+    {
+      "file": "assets/Content/Data/Events/AbandonedJojaMart_vi.xnb",
+      "size": 740,
+      "sha256": "1063500e89a7be9e00e2fc3d7f88ce1dce81f7cdef1506164cd7dbf083f6363e"
+    },
+    {
+      "file": "assets/Content/Data/Events/AnimalShop_vi.xnb",
+      "size": 3404,
+      "sha256": "f08830faf3b67936e65f58cd3d0cdf121e84c5f52ffe496f01406f01875de374"
+    },
+    {
+      "file": "assets/Content/Data/Events/ArchaeologyHouse_vi.xnb",
+      "size": 3170,
+      "sha256": "2f6710acc5572928ce640529619e308ec75b9a16eec3c243efdbc36f895fe9a1"
+    },
+    {
+      "file": "assets/Content/Data/Events/Backwoods_vi.xnb",
+      "size": 1856,
+      "sha256": "adc2040417e0c4efc961619d7596fb94e32b3bd95412bb2f939b90f16626455c"
+    },
+    {
+      "file": "assets/Content/Data/Events/BathHouse_Pool_vi.xnb",
+      "size": 1144,
+      "sha256": "a4245b94bfb4d9902b13b6a63f3bd8bcfae467d4a609bd6b2c7eae9d93ffe12c"
+    },
+    {
+      "file": "assets/Content/Data/Events/Beach_vi.xnb",
+      "size": 7450,
+      "sha256": "81b50e61c62dbdc35d0aa2265877e3f0b3515c0cf2615dd1ae0aa9bb43ffd32d"
+    },
+    {
+      "file": "assets/Content/Data/Events/BoatTunnel_vi.xnb",
+      "size": 1108,
+      "sha256": "6c236fbe5cb0a24010d1d579d924d2c51c3b2283cf2a88497c286386f8cf83b9"
+    },
+    {
+      "file": "assets/Content/Data/Events/BusStop_vi.xnb",
+      "size": 3720,
+      "sha256": "3c61f634a44548000aeac8101540adad09d5f3f4986373d423f9a9143d2bae50"
+    },
+    {
+      "file": "assets/Content/Data/Events/CommunityCenter_vi.xnb",
+      "size": 1438,
+      "sha256": "061725d1d065dcb468191e70d603388cfb45258b95739a052156e3c2410845ac"
+    },
+    {
+      "file": "assets/Content/Data/Events/ElliottHouse_vi.xnb",
+      "size": 2340,
+      "sha256": "7383f6eb58ed7ad90d047973e36389f76dc91e4330e8d2453af63c4d0c0b8316"
+    },
+    {
+      "file": "assets/Content/Data/Events/FarmHouse_vi.xnb",
+      "size": 9066,
+      "sha256": "97659fa1e43faa05d2f34fa3f869f564abc0222781501c9c052022332d49220b"
+    },
+    {
+      "file": "assets/Content/Data/Events/Farm_vi.xnb",
+      "size": 9214,
+      "sha256": "95d9b3bbd637742c022a3054fc7fdeee0db3570772652a77e145b733ef1684bc"
+    },
+    {
+      "file": "assets/Content/Data/Events/FishShop_vi.xnb",
+      "size": 1660,
+      "sha256": "f6b55025418a6061eadf2ee460e3318746e881f767f1de18f7c0bfba490f9792"
+    },
+    {
+      "file": "assets/Content/Data/Events/Forest_vi.xnb",
+      "size": 9562,
+      "sha256": "2e27670e675790b6d710a5cad8c0ff82159dfc5b08a566512edfd8eb96ca9bec"
+    },
+    {
+      "file": "assets/Content/Data/Events/HaleyHouse_vi.xnb",
+      "size": 5754,
+      "sha256": "1514210976ba4c0e073f2bb99d418add5a9955000cdb1e7d84a67b75cb735c52"
+    },
+    {
+      "file": "assets/Content/Data/Events/HarveyRoom_vi.xnb",
+      "size": 880,
+      "sha256": "044a7542a03dc3ec333c3f2aab2eb8358aee6c5e04c5ec3cefe2d2060e1a4159"
+    },
+    {
+      "file": "assets/Content/Data/Events/Hospital_vi.xnb",
+      "size": 3272,
+      "sha256": "4802636ede437e01ce5ede607596ac3ac590e4c6cc99eb6474de093acbe92e25"
+    },
+    {
+      "file": "assets/Content/Data/Events/IslandHut_vi.xnb",
+      "size": 1558,
+      "sha256": "56e62647cd5efedb8877c1d199b411d2c8e5b1678c997af5d70caaab73056859"
+    },
+    {
+      "file": "assets/Content/Data/Events/IslandNorth_vi.xnb",
+      "size": 1546,
+      "sha256": "79950f826d07d4b109151c6f3105c408dbf75a8cdd59361803b649b7a5632d07"
+    },
+    {
+      "file": "assets/Content/Data/Events/IslandSouth_vi.xnb",
+      "size": 2574,
+      "sha256": "1f35c854b6ce11dbcdac74aac593579f0325465abb9e7be9d70f3d8ed8cf030c"
+    },
+    {
+      "file": "assets/Content/Data/Events/IslandWest_vi.xnb",
+      "size": 1820,
+      "sha256": "9a58a2a2f355cf5a888b872c2bf7d172a4796e3ea2aeec56735e42db5a57478a"
+    },
+    {
+      "file": "assets/Content/Data/Events/JoshHouse_vi.xnb",
+      "size": 4240,
+      "sha256": "2fbaeb768caad9a34313e8fba3c87229abd95fb0808a04bb3459cc93c4b26edb"
+    },
+    {
+      "file": "assets/Content/Data/Events/LeahHouse_vi.xnb",
+      "size": 3434,
+      "sha256": "b22750102f8b65d2d6f33c375b2f966a3f77b36e7b4d36b8c2604818b398baa8"
+    },
+    {
+      "file": "assets/Content/Data/Events/ManorHouse_vi.xnb",
+      "size": 9258,
+      "sha256": "e9b62146e1f6e1946b71ec429da1cf49b1c6694c5b7264301574226f00743dab"
+    },
+    {
+      "file": "assets/Content/Data/Events/Mine_vi.xnb",
+      "size": 1960,
+      "sha256": "7eafe79bfea5244891a0d45118b670d9d96422a91d2f955ae6c9bf33de961b65"
+    },
+    {
+      "file": "assets/Content/Data/Events/Mountain_vi.xnb",
+      "size": 8140,
+      "sha256": "9d15e3a764a343cbea79ed0f41c2cf0b64ef12504192d7093e618cf12c09d5bb"
+    },
+    {
+      "file": "assets/Content/Data/Events/QiNutRoom_vi.xnb",
+      "size": 1298,
+      "sha256": "d1350ec8bf4332d65192e93563271c67aa92e0c82d55f672187c3b64a010e4d5"
+    },
+    {
+      "file": "assets/Content/Data/Events/Railroad_vi.xnb",
+      "size": 2964,
+      "sha256": "9bf6b0b35e158b0d718a86c034a1226840258f4fd19ee4609fb06c39038b1dc5"
+    },
+    {
+      "file": "assets/Content/Data/Events/Saloon_vi.xnb",
+      "size": 7676,
+      "sha256": "8985d2a95c8c93cd158700dea47c757b8546419cb4fa3fcc2819300f2999f187"
+    },
+    {
+      "file": "assets/Content/Data/Events/SamHouse_vi.xnb",
+      "size": 3446,
+      "sha256": "0f3148be3da555e2e8c8b53c712c6cbd0686d155044a6d74cf59c4aad4f02695"
+    },
+    {
+      "file": "assets/Content/Data/Events/SandyHouse_vi.xnb",
+      "size": 656,
+      "sha256": "dbec13baa55a277c27ace887c2ef0ea39272a7ef64588ccb5f136c42de21e129"
+    },
+    {
+      "file": "assets/Content/Data/Events/ScienceHouse_vi.xnb",
+      "size": 6290,
+      "sha256": "944e7303dad3db0286847b9b72c3e34ad84d5da6916624f8705f801a40139637"
+    },
+    {
+      "file": "assets/Content/Data/Events/SebastianRoom_vi.xnb",
+      "size": 5818,
+      "sha256": "fcf7254b3f80a4d1bb987313f90d97571e523fd402151f8134e843b463254b26"
+    },
+    {
+      "file": "assets/Content/Data/Events/SeedShop_vi.xnb",
+      "size": 5360,
+      "sha256": "318d4f8c4dd03bc6d38c33dcac4a76706bc0e7aa59220785cac05f3e12ee1d2c"
+    },
+    {
+      "file": "assets/Content/Data/Events/Sewer_vi.xnb",
+      "size": 1674,
+      "sha256": "0f7a309d7674e838d60049a0a948c7146681d52fdad121bd62d31006feb952cf"
+    },
+    {
+      "file": "assets/Content/Data/Events/Sunroom_vi.xnb",
+      "size": 1462,
+      "sha256": "a061bb09d96846e8708e8f2fbbd88a9a6dc4a360970b71f689a04e2320193c01"
+    },
+    {
+      "file": "assets/Content/Data/Events/Temp_vi.xnb",
+      "size": 2182,
+      "sha256": "f60d1845b6a5e704267ec88eda914327a6616c7793d863a9abc7562788d26d02"
+    },
+    {
+      "file": "assets/Content/Data/Events/Town_vi.xnb",
+      "size": 21732,
+      "sha256": "27b4d1c331ddeb10067bdffbd072d0cfe04fe84acdd2cf2a68b255cbb365de0d"
+    },
+    {
+      "file": "assets/Content/Data/Events/Trailer_Big_vi.xnb",
+      "size": 1566,
+      "sha256": "ce6e1fb5b6a01a3511d2f28d20bbe89f534f3c1447a0db4426680cae02fdb310"
+    },
+    {
+      "file": "assets/Content/Data/Events/Trailer_vi.xnb",
+      "size": 2446,
+      "sha256": "0abb7728826285686d08d08560d35ba2f460ba4b2753109ee30a83a4cc7caf07"
+    },
+    {
+      "file": "assets/Content/Data/Events/WizardHouse_vi.xnb",
+      "size": 2458,
+      "sha256": "f4e0a2d6ff8cf9b154250317d93a253b5e14b6abf11d82255b0f2940b7902557"
+    },
+    {
+      "file": "assets/Content/Data/Events/Woods_vi.xnb",
+      "size": 1908,
+      "sha256": "1aa2b91c253859895efbca82302918506a63838eeacd46d14434121690d9d3ab"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/fall16_vi.xnb",
+      "size": 7006,
+      "sha256": "a099c296d21757a970248436ee6d4c379b97d18ffb058d8849cf312e55ce1131"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/fall27_vi.xnb",
+      "size": 5704,
+      "sha256": "1477c32bea3ab9698cc727395fa95283b614b9d505b200f9d0a7e38d44a5ae4f"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/FestivalDates_vi.xnb",
+      "size": 432,
+      "sha256": "83f8e702f1a20bda1a0b7cd1b6c0463a4d7058edab11d6d981f13b5cbb13d2c3"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/spring13_vi.xnb",
+      "size": 6082,
+      "sha256": "1b2c6a9e978c564c586c9b716d5dc7f6f1c35101ad5ef8d16b76699a58acd82f"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/spring24_vi.xnb",
+      "size": 5072,
+      "sha256": "3f61663dac3876267f977b80ca6098c54521197685a84b48be8c1ad5be65454b"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/summer11_vi.xnb",
+      "size": 8094,
+      "sha256": "f039c6e6830f619299068538e808d597a09f215f13f5b1ba765802fc4fe40f47"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/summer28_vi.xnb",
+      "size": 6082,
+      "sha256": "a9c3c3044f418b4ccd7dd67a4f90141fae47f9277b4f505b9bc072d5694856d9"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/winter25_vi.xnb",
+      "size": 5908,
+      "sha256": "d31649f232de1c98a970b3d73e261f645c722407a31dc55e31a10a10ac299158"
+    },
+    {
+      "file": "assets/Content/Data/Festivals/winter8_vi.xnb",
+      "size": 7474,
+      "sha256": "ff4daeba649fc79ad38228f373abd9067667bf64a03bc1426a15100e5e40150c"
+    },
+    {
+      "file": "assets/Content/Data/TV/CookingChannel_vi.xnb",
+      "size": 5288,
+      "sha256": "af02da53c6c6a70783f8c42ee752a579cb23612e898ef7eea037c441e6cc11b6"
+    },
+    {
+      "file": "assets/Content/Data/TV/TipChannel_vi.xnb",
+      "size": 7102,
+      "sha256": "59305fe522e3624d55b05a9b5ffe3182ea27e65fe21f9c3e10219e64875ea0ab"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/NewFont.fnt",
+      "size": 46920,
+      "sha256": "5fcd9a57f402bc6441f4402e0be696f1982f2eed132f0ce3e12231ce063f9d17"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/NewFont_0.png",
+      "size": 40883,
+      "sha256": "7f4d42c6c66e691d9454ba8de711009d6452b6faf7c0fa896f01381272952cf4"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/StardewValley.fnt",
+      "size": 46969,
+      "sha256": "86ad73b82d1e62704dffb97dc856aac4908f45e3a56a2eba84eef0337947b561"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/StardewValley_0.png",
+      "size": 48436,
+      "sha256": "08a4350f85e33ea64e4ce1010137a0ff94efe37d28f4e697356780f13639c586"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/Style1.fnt",
+      "size": 151423,
+      "sha256": "5451c43bb95ef7a4a280facc933f19480cc33b3dc48aa8c4a07a1b3abd8e19fd"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/Style1_0.png",
+      "size": 145581,
+      "sha256": "4c46543194804efc21328cf691875cd92f1581a40bdd0d7d2e681d86ef19d6d2"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/Style1_1.png",
+      "size": 139452,
+      "sha256": "56049fd93a8d0016cbd6d642fe90f38e481f12e4fd2b2add68f3a1d7f2dd567f"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/Style5.fnt",
+      "size": 120100,
+      "sha256": "9277196afb67ceb549003551593bbb58063a09d8166f3f11b8c65ed31e358b20"
+    },
+    {
+      "file": "assets/Content/Fonts/Font-Vi/Style5_0.png",
+      "size": 82976,
+      "sha256": "dadbe7d64ad5e062875dd538e95f08c164da43bd8555f66fb6f833a374135590"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Abigail_vi.xnb",
+      "size": 738,
+      "sha256": "d9a7d3de2fd6baa7aca2969c9b84c7aefcd7991459bce609a8c42cdf57f043f2"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Alex_vi.xnb",
+      "size": 656,
+      "sha256": "a6e361be76c1dc64c764a2eb1228a9b4d7d07fdfe8bda917e94f6f520edf6c44"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Caroline_vi.xnb",
+      "size": 878,
+      "sha256": "fe52797bddd6450b1b1c438c82a0acc2cea7bd284f8c93eecaf302db1c096e13"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Clint_vi.xnb",
+      "size": 632,
+      "sha256": "043d0eaf5cceff6bcd69426674ae46ff05e99fc6075887dcee2a33d8132d21cb"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Demetrius_vi.xnb",
+      "size": 534,
+      "sha256": "3fd28ab70f42860fb165c430be71a2c6936bd0bc60692c9cc908144af8f79143"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Elliott_vi.xnb",
+      "size": 572,
+      "sha256": "57055d6a73bfe29f4ca25ca853a59541abb6566c998f8403698e1040e7107cc3"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Emily_vi.xnb",
+      "size": 1158,
+      "sha256": "41b68ab2b6823008858da10084ee7b0b4fa90ca182c3f1d64ef6ec9c1d0e88cb"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Evelyn_vi.xnb",
+      "size": 740,
+      "sha256": "ca1f59f89951a2d3f380f907f00455a15329467195bd6a8ab4a0835bfade7beb"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/George_vi.xnb",
+      "size": 556,
+      "sha256": "9651565b49b5db44d1c7160b3d5c8f42ae35a9f6d35bdebe9ff18a31e5ee0f63"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Gus_vi.xnb",
+      "size": 636,
+      "sha256": "85af1f0016a5ec0273c2b9b5509946d6eb0c7e941245f42bd4e068d8d3d9bb62"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Haley_vi.xnb",
+      "size": 590,
+      "sha256": "74ff6d22c84d2d75e6b62164078eb62d9c49d470ea481f3af32635a9e2b028e2"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Harvey_vi.xnb",
+      "size": 674,
+      "sha256": "3b5cfa8f2a0e6612bef8cd7dab84126a39733b3be2adec0e3328a992ef32079d"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Jas_vi.xnb",
+      "size": 508,
+      "sha256": "29da31866c29a1c4430763e8ea548962bf35d2aa4d7c5b19821f6ddc77ec85a5"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Jodi_vi.xnb",
+      "size": 690,
+      "sha256": "b3bc196b5b2da0593120122924707490c52c254da9d5bbb14ca2a894340742b6"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Leah_vi.xnb",
+      "size": 494,
+      "sha256": "b51d54d394e314092a84ae4f6cee061a195f034f077c188f561de114ed82f066"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Leo_vi.xnb",
+      "size": 618,
+      "sha256": "87479e44cda64f4dd882cc7ed5862c16d744b14c3c0cbc0ca72a837230dbfc2d"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Lewis_vi.xnb",
+      "size": 698,
+      "sha256": "1091d0c140cc884d21167a7b6d6483631c92771cc5bf8cee5311b1c89e0f6d1c"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Linus_vi.xnb",
+      "size": 450,
+      "sha256": "a6d837c3655a9f27364ec04c13963fcd84eb034817bd991631e59d88f88b3273"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Marnie_vi.xnb",
+      "size": 598,
+      "sha256": "910256a9a313b319389691bdc0187ec2f9976135598c4fc13443505b5ee45c9f"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Maru_vi.xnb",
+      "size": 668,
+      "sha256": "e8ea7519c5b99d74bf28478f7e575e5b74d3749ce7d9b14bd8ddb1566038f975"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Pam_vi.xnb",
+      "size": 360,
+      "sha256": "74bc6c8752923a0995e21a483d2702e5febc20143a753ecbab0cf07480bafc92"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Penny_vi.xnb",
+      "size": 648,
+      "sha256": "22dfa41efb72e6efcd75643fc96b2f0963e94cbda8ae0830658c529cc97a8633"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Pierre_vi.xnb",
+      "size": 338,
+      "sha256": "029f6aaa0a01d6d3ba3004592e3607f9f674c34052f46284c04a758770c9b577"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Robin_vi.xnb",
+      "size": 526,
+      "sha256": "6936881077e41121da195f82aff6ea25ae019f37e576362d1bd4878c23b57ad6"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Sam_vi.xnb",
+      "size": 830,
+      "sha256": "0caac59ede87dad4298d3f7b54bab31f13da4117b0a0e06eaa3ca8765004ccb7"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Sandy_vi.xnb",
+      "size": 690,
+      "sha256": "55c903616fc18377267f060d40850c6030b4cdcf8b8dd02c153b1e486f7ad0d8"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Sebastian_vi.xnb",
+      "size": 822,
+      "sha256": "b514c75110c35a3ed2ec3221ef03d17d67ef8e3daa70c01ac0ae209e4611dcea"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Shane_vi.xnb",
+      "size": 758,
+      "sha256": "7e15c5330dca6361b7f1c0208fa66d20baef0bc365048810fd0271bde846c986"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Vincent_vi.xnb",
+      "size": 428,
+      "sha256": "ff6a800ca3c21ca75a31b01a9dd23409da6c074de586a81c2671ec03f83402f3"
+    },
+    {
+      "file": "assets/Content/Strings/schedules/Willy_vi.xnb",
+      "size": 842,
+      "sha256": "3f7bd9fbb7c633e1b7b42e14ccfef1c654ecdcdf3bc6aacdc1946f7afffacae5"
+    },
+    {
+      "file": "assets/Viethoa-internal/Buttons/ButtonPatch.json",
+      "size": 431,
+      "sha256": "75671c6f27d77562de2999e99d9b1aed18393495263d23bf1a81b0d33bc97370"
+    },
+    {
+      "file": "assets/Viethoa-internal/Buttons/RimeNovi.CatValley.png",
+      "size": 2545,
+      "sha256": "9abc1145c8cdc6b6a7fd4f9c830d97acbac2517662548e56f585a732b74de27d"
+    },
+    {
+      "file": "assets/Viethoa-internal/LooseSprites/GraphicsPatch.json",
+      "size": 5188,
+      "sha256": "d1b8deaa6661d7076b74730de26c1c4e698c85d87b68437ccdb1c2735cd206be"
+    }
+  ],
+  "original_exports": [
+    {
+      "file": "Characters/Dialogue/Abigail.json",
+      "sha256": "84595e87f0bb045aa5acd353d00e8fa90199c5e970dec0a044745785a1ddb833"
+    },
+    {
+      "file": "Characters/Dialogue/Alex.json",
+      "sha256": "d1bddb9e6e776b4e23fccf84ac6db4ff01e792bedf9719742548b760609095d2"
+    },
+    {
+      "file": "Characters/Dialogue/Caroline.json",
+      "sha256": "f1606334f901c2047c429e3ab46784ffe59228224435c431d010ad82f9d78ef2"
+    },
+    {
+      "file": "Characters/Dialogue/Clint.json",
+      "sha256": "7890e40b39b85158839e53ddcc065e63dc183111b96c7c55295a5ed78918b204"
+    },
+    {
+      "file": "Characters/Dialogue/Demetrius.json",
+      "sha256": "4421af4b38fa5b0dc7045712a8d4458ed7a68646d20087c64aecc3a6f3ea8064"
+    },
+    {
+      "file": "Characters/Dialogue/Dwarf.json",
+      "sha256": "91108e77f093dc72938663e5fe17801267f23f122d5023357694aa5b12b0a9a8"
+    },
+    {
+      "file": "Characters/Dialogue/Elliott.json",
+      "sha256": "c46100bd96615ecc7b2a2d6f858430a44141bdac27ad5fd7042d822615c9b022"
+    },
+    {
+      "file": "Characters/Dialogue/Emily.json",
+      "sha256": "ca2ee70c977a6d2b9ae394d5aaa8dc2abc71d3eef932ab069d36afbd96c911a3"
+    },
+    {
+      "file": "Characters/Dialogue/Evelyn.json",
+      "sha256": "a8eb5a0d62f8e4b7abfcabd9e5477b5771f4be24c33411f603c4b6101207c334"
+    },
+    {
+      "file": "Characters/Dialogue/George.json",
+      "sha256": "ed9539b8c84c94499e1c25413ca11fd3af78e89b7db26363b7fad5d77a543aed"
+    },
+    {
+      "file": "Characters/Dialogue/Gil.json",
+      "sha256": "cc1f1d44ef5650e0be1d9020fa7db335b61ed6d6d50ecf0032093f95af33335f"
+    },
+    {
+      "file": "Characters/Dialogue/Gus.json",
+      "sha256": "01b0910638138d20e182867781271eb5f46ce73faf07366e9a5abe873a452137"
+    },
+    {
+      "file": "Characters/Dialogue/Haley.json",
+      "sha256": "e0348668eba30595b08d98c0094df09483f56d1d705e5bd041df7f08b4a8a37e"
+    },
+    {
+      "file": "Characters/Dialogue/Harvey.json",
+      "sha256": "d0df6460d3d7e7be94cafe1374cdd3b715d9faf402d716bcafca6129e04ee11a"
+    },
+    {
+      "file": "Characters/Dialogue/Jas.json",
+      "sha256": "5a19d4a7ac859a0cf222e10aece185d5896f651cbc63a230fe49315f382f9191"
+    },
+    {
+      "file": "Characters/Dialogue/Jodi.json",
+      "sha256": "b7832dc4325b1749d17f3335947f25a7d020526b89a9dba4097ace346b87cd26"
+    },
+    {
+      "file": "Characters/Dialogue/Kent.json",
+      "sha256": "60d2db861d939d9c4d09f972f94295869fb5ab69fc2c60d441b2d3e31db387b7"
+    },
+    {
+      "file": "Characters/Dialogue/Krobus.json",
+      "sha256": "95d10647bf28402024aa2376eb34d95154f18f769e4170290535e02ede48353d"
+    },
+    {
+      "file": "Characters/Dialogue/Leah.json",
+      "sha256": "ce54f4bb53c8bde9b53b7784222757dffe97076668b5f60d7402a1e95b214578"
+    },
+    {
+      "file": "Characters/Dialogue/Leo.json",
+      "sha256": "5588fa8bb4c357b35205e0fa6ffc4248a7599021d7697013783df35feeaf343a"
+    },
+    {
+      "file": "Characters/Dialogue/LeoMainland.json",
+      "sha256": "ecc2710ffb274c3ede347bcc59b059bdb783d772faf5d490615a5fb66b7a287a"
+    },
+    {
+      "file": "Characters/Dialogue/Lewis.json",
+      "sha256": "916e47b6ebdf38845a2cc9072f6c3c33261b891c841cd8b4bd814c95e1a580c4"
+    },
+    {
+      "file": "Characters/Dialogue/Linus.json",
+      "sha256": "134b1fe4b35437e3ccda546e9a4485906211897f899a629372a47edb26f0040e"
+    },
+    {
+      "file": "Characters/Dialogue/Marnie.json",
+      "sha256": "a1296b4554fa5d08619329624a590ba6e1a699b5551065d3fcb594b4ca6e89c6"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogue.json",
+      "sha256": "e878bb7a8cb57db836b4bc70b7cf3fb6744e316ee7ac040e8382df7025e874f6"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueAbigail.json",
+      "sha256": "96caa0e7c2985e2f65a7c541323d09e2a0e7e4b03c8b7b2cefe5df6ffeccf991"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueAlex.json",
+      "sha256": "3add89cd65843a9bf3e6857129e8637ea8cfe515c9119c9bafff69325899413c"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueElliott.json",
+      "sha256": "0cefc809a8c39f0f51b724ca6c05d00f0100fd71918c086af28eaaf46df5e715"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueEmily.json",
+      "sha256": "46e0ca3e43b03e2bbc8ab569973655835d592dc1e2030485723785bcda855be6"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueHaley.json",
+      "sha256": "779ca3a523ee71565261cd14a9ef7defb7c719380fb22fefdc99a3489a9ab235"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueHarvey.json",
+      "sha256": "abfb0993259b4df3d477b239d8e61ed6c8d582a35df57453d915e570a6bfca48"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueKrobus.json",
+      "sha256": "1b86be2ac134b2fbbf97ecfee3f1183da65393c546f7141d2408e24452ff4050"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueLeah.json",
+      "sha256": "245491d1062b273602d30b5bdd5ccbc6bab7877f00667cff6b4daa6f2097c366"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueMaru.json",
+      "sha256": "4c4cb99f600af2d183ba3ce85e6945d95c69d41de972df3887ad4155830ab7b2"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialoguePenny.json",
+      "sha256": "bdca7a25c16eae66c232c75cecc9436c3c7dcf4c928cd2c02c4ee363d46ddd1a"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueSam.json",
+      "sha256": "bcccd6b5dfe4c4d3acf504b251e4a4b3f0b1fe12c3ece93a9c30455c381a7662"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueSebastian.json",
+      "sha256": "0a417b2e7d9a46abb49c4945411c8be42e763e1f1bd23e02a9971f6960c84206"
+    },
+    {
+      "file": "Characters/Dialogue/MarriageDialogueShane.json",
+      "sha256": "5a70df0b6e2176395825987348d871fce75db9e42c2e82db67c77ac1ad54e37d"
+    },
+    {
+      "file": "Characters/Dialogue/Maru.json",
+      "sha256": "c937293450d2a48fa347c273eac9f45b47007e3866547e48013b69529f0f34ae"
+    },
+    {
+      "file": "Characters/Dialogue/Mister Qi.json",
+      "sha256": "7549092a8fa9381e45108fdb4fd044eb3c7d1eb71944c7f63263106a183e3e87"
+    },
+    {
+      "file": "Characters/Dialogue/Pam.json",
+      "sha256": "a085abaf2b77cc0fa733dcec98955998fe422f1821bd973c12df7085b7fecad8"
+    },
+    {
+      "file": "Characters/Dialogue/Penny.json",
+      "sha256": "5a2b18379f94641e80eeac05aa97d18fb84e35ebf29cfc37d4a57b9fe8c98cd4"
+    },
+    {
+      "file": "Characters/Dialogue/Pierre.json",
+      "sha256": "a825d892dd5ff7c76a2fdd15d251246705f3019c905d8e9e1133ec16f645a56b"
+    },
+    {
+      "file": "Characters/Dialogue/rainy.json",
+      "sha256": "b1c4f66d00215e04c8501589e98880d24764758e6d4fd68b3eccee084e9a7439"
+    },
+    {
+      "file": "Characters/Dialogue/Robin.json",
+      "sha256": "81c0385ad141922952c5c12eb428292e9803cacfc5517c6b576c8852e5899f82"
+    },
+    {
+      "file": "Characters/Dialogue/Sam.json",
+      "sha256": "bd727a4488e2f74caca71eabf5080d3450a282b55c9d986ab349a0fbd230ef20"
+    },
+    {
+      "file": "Characters/Dialogue/Sandy.json",
+      "sha256": "d27da013eb21dd58fb13473163e839c6340ddf5a5c1579ae3a37f00f3a8d8862"
+    },
+    {
+      "file": "Characters/Dialogue/Sebastian.json",
+      "sha256": "5481989580ffcfda7ef1351902ba11485e7c72fce6d53cbf20a8e79a63e04955"
+    },
+    {
+      "file": "Characters/Dialogue/Shane.json",
+      "sha256": "6f0cc2e0c91dde03d92fd4d3606052adc33fe1b363af80119de632c78e5c51bd"
+    },
+    {
+      "file": "Characters/Dialogue/Vincent.json",
+      "sha256": "3c58b86eb7c6e974b48f80facb6a56a48bf9bbaa3497a2fe449e86db90859a61"
+    },
+    {
+      "file": "Characters/Dialogue/Willy.json",
+      "sha256": "7766447e602e38ec9debccf364ff16c789a6eff0a7051660a88fa7284e54d3fe"
+    },
+    {
+      "file": "Characters/Dialogue/Wizard.json",
+      "sha256": "1bb7965168871222a7815d287cf2c4b14dca886072b568c8a6d6a3c65fb141e8"
+    },
+    {
+      "file": "Data/Achievements.json",
+      "sha256": "6c8d0b4e5c60313ed8f2b14e97ffd532206b7ddfbf8783fbd731d61979e00e95"
+    },
+    {
+      "file": "Data/Boots.json",
+      "sha256": "c479d6778a2009e64effb1e8d98b0d9c85b4a89d401baf544e0509ab1bd96034"
+    },
+    {
+      "file": "Data/Bundles.json",
+      "sha256": "5c2b0d43152bef4c6e02f34e0e1364a0fc93a417023b427a4a3d505f257d4ad8"
+    },
+    {
+      "file": "Data/EngagementDialogue.json",
+      "sha256": "8f66f13cb41d1b4f669321b369c0a002685818607c23678282d84f39fda7d1fa"
+    },
+    {
+      "file": "Data/Events/AbandonedJojaMart.json",
+      "sha256": "e8c2f83c4c89990f9407de2c54e970fc716f80a8a2f8d4631ad2d63f67473351"
+    },
+    {
+      "file": "Data/Events/AnimalShop.json",
+      "sha256": "6c34e413671e5eda38ea709c839edf5501a3639f4db0ea38dfa648eee0baf1ba"
+    },
+    {
+      "file": "Data/Events/ArchaeologyHouse.json",
+      "sha256": "cbfcc234b828d9a4e1744348387319b3c0021318fa4d7ae06ca1e872e6bd2a61"
+    },
+    {
+      "file": "Data/Events/Backwoods.json",
+      "sha256": "0d8ae850ac109bba78a41c79cce11648f5a1c94f33a979dd6b0db13ab88a5b29"
+    },
+    {
+      "file": "Data/Events/BathHouse_Pool.json",
+      "sha256": "1bcf6062264a20e8a49077a9606a03dca156dfc3d5efc8eff0bba472bebdda74"
+    },
+    {
+      "file": "Data/Events/Beach.json",
+      "sha256": "a08599936dd2e1ddbb0776ee5e425ff7249c95ea3921ca10950bf408a6953ece"
+    },
+    {
+      "file": "Data/Events/BoatTunnel.json",
+      "sha256": "b3b6bc8ba2b2988f9f4ee792b73413c5dda76f62312f137240eb7494b09f2c1c"
+    },
+    {
+      "file": "Data/Events/BusStop.json",
+      "sha256": "36255f141ca0d1b51f114aa6126ae144a342fa7d4594a81368f946d3c7f0c884"
+    },
+    {
+      "file": "Data/Events/CommunityCenter.json",
+      "sha256": "0a90901bf93844396349936eaaab8f2fbe07a71b904e01897886625fb439fe4c"
+    },
+    {
+      "file": "Data/Events/ElliottHouse.json",
+      "sha256": "3293f3d523f860692c9af0d23cb4ab29d730ed0cf6db6316effd3a610feb9b7e"
+    },
+    {
+      "file": "Data/Events/Farm.json",
+      "sha256": "a455efd0139b6c624412e08bd937b3ed50dc755beccd294f926239f67aa3ba4b"
+    },
+    {
+      "file": "Data/Events/FarmHouse.json",
+      "sha256": "eed69fc779e0555ec4f9484d62abf1c91de89f666704741f6bd91b34aec3479b"
+    },
+    {
+      "file": "Data/Events/FishShop.json",
+      "sha256": "1dd9a3f69e4c1d4fce0fc146f397cc4b6e3e237dd356a33481a77c8635a7f9a4"
+    },
+    {
+      "file": "Data/Events/Forest.json",
+      "sha256": "d0f069cd064d9628fa58b2c91dd2aa0c4e50f269f1c8872013569f9684a4cfec"
+    },
+    {
+      "file": "Data/Events/HaleyHouse.json",
+      "sha256": "635de379f313fd92d01527e91f49704def5a8f9fecbd5ebb6c3d2224cf4a0d79"
+    },
+    {
+      "file": "Data/Events/HarveyRoom.json",
+      "sha256": "80ca74b4180c9771753bde4376233b29c4014b81f1f394f2e4c1e632c6ab37df"
+    },
+    {
+      "file": "Data/Events/Hospital.json",
+      "sha256": "d45f6fb562d30fa160ee7120166d1f1c5bd906f782aa4faf87852b92c08da123"
+    },
+    {
+      "file": "Data/Events/IslandHut.json",
+      "sha256": "703294d6c5671fdbf266f5a1885721cbe82ca688ca2cfa0a7e4f1abfdbacf487"
+    },
+    {
+      "file": "Data/Events/IslandNorth.json",
+      "sha256": "e3af8fee5b41c74cf3af1f0aa79dd2a334d4594afd3a052749404782baf5e378"
+    },
+    {
+      "file": "Data/Events/IslandSouth.json",
+      "sha256": "bcb5b5e4d9084d5fe981358f71c66cfb45135dc95b8648d3993983e1a2594b75"
+    },
+    {
+      "file": "Data/Events/IslandWest.json",
+      "sha256": "7245a29759ba81b39b06f590f9dedb06de9beb082a80d8376a9ae4003eefe9ea"
+    },
+    {
+      "file": "Data/Events/JoshHouse.json",
+      "sha256": "ffcd23360520ce33e883790bb3d9447b7dd47967d29fa5d6edf6b96d6ba17388"
+    },
+    {
+      "file": "Data/Events/LeahHouse.json",
+      "sha256": "228c3fcc9a5e12f5b3dc1c1c92fc513c26326b62265b07523b8034ac05ccbb00"
+    },
+    {
+      "file": "Data/Events/ManorHouse.json",
+      "sha256": "072994b13edf36b76b4597ba0c0d08a32822f171095f0e1017a23999795bcf5c"
+    },
+    {
+      "file": "Data/Events/Mine.json",
+      "sha256": "7aef12614683e84c8a3aa5702c2845c7fa8e432b252431a315f222fbbb703154"
+    },
+    {
+      "file": "Data/Events/Mountain.json",
+      "sha256": "c5883ea9bd2e73df6a74b4387a72b71fd652bd4beed4205ebb84e302e7b99f54"
+    },
+    {
+      "file": "Data/Events/QiNutRoom.json",
+      "sha256": "a774a5909a63b6e0b1614f8939810a37a3b9d7f6c5f0edf317c3c4e9861901fc"
+    },
+    {
+      "file": "Data/Events/Railroad.json",
+      "sha256": "7e49886cb3d5d594bbeae0c318cfbd72f12748c3e07274cb462ffa57c6cc1c8d"
+    },
+    {
+      "file": "Data/Events/Saloon.json",
+      "sha256": "604875739d554363cd6b8841b23a070abcbbe888c66ddabfd009d5febc65effc"
+    },
+    {
+      "file": "Data/Events/SamHouse.json",
+      "sha256": "dba552dd8495ffcd26ff3a1ebf43d4daecd0c186a743498340f369bd9acbda45"
+    },
+    {
+      "file": "Data/Events/SandyHouse.json",
+      "sha256": "337baaca7469488c441548c7d53b1d867da7759e7b72cedd28f1967caee7cd7d"
+    },
+    {
+      "file": "Data/Events/ScienceHouse.json",
+      "sha256": "083b0139be268104895fa5d2bfff0cfa4af88803ce7ce96c798e95d6309ef5cf"
+    },
+    {
+      "file": "Data/Events/SebastianRoom.json",
+      "sha256": "1c297936cbd237d227126449d3127ae4aae56184b329e1656da1b2593cd5e9ae"
+    },
+    {
+      "file": "Data/Events/SeedShop.json",
+      "sha256": "bd8d8066adbb0b76eaa48f096c083aaddef4e9c99305b02e1d8ae592f479c548"
+    },
+    {
+      "file": "Data/Events/Sewer.json",
+      "sha256": "ec0344dbfc679a4d20b43dbf91a7082b4115e5aa010dd4430da9912c02e564c0"
+    },
+    {
+      "file": "Data/Events/Sunroom.json",
+      "sha256": "feded6d98b2ff5f654f317073fac01e34ca9e1c36977a8a3ba5dc836707490ed"
+    },
+    {
+      "file": "Data/Events/Temp.json",
+      "sha256": "0e659ac48feb42cda5c0f7119ff5c340dafa611115282c6120a57432b0683b3e"
+    },
+    {
+      "file": "Data/Events/Town.json",
+      "sha256": "a4639ee1609dca27841aa13349cb2c22087f83dd95e4cf6f93832b8ef1ae0679"
+    },
+    {
+      "file": "Data/Events/Trailer.json",
+      "sha256": "37a9dc46e7fb24d76bc5fedd298314a914146e355225a5e6bf813ac9e4ef645c"
+    },
+    {
+      "file": "Data/Events/Trailer_Big.json",
+      "sha256": "00b306b2b635cf088b7612530ec9bc9961c57b0c378a96ced75d9325790b106c"
+    },
+    {
+      "file": "Data/Events/WizardHouse.json",
+      "sha256": "2446d12b60250a21fb1539dbf6df3046c114f2aa48618287c88c40b5f0af815f"
+    },
+    {
+      "file": "Data/Events/Woods.json",
+      "sha256": "65d85f4d8bd2e9f4ad72a242f80e79f73de4835c70f312b7ff4b653d0e51d2da"
+    },
+    {
+      "file": "Data/ExtraDialogue.json",
+      "sha256": "eea084537253541733b6f7b304278818fb504708a30aac1a8f183caee1eaabce"
+    },
+    {
+      "file": "Data/Festivals/fall16.json",
+      "sha256": "424c24bf018998ef6c3afc95bea5e0e726c6ebfb487c0c1cf6dafce523620df0"
+    },
+    {
+      "file": "Data/Festivals/fall27.json",
+      "sha256": "8955882513df409614622d2a807d03f2a660f6d11bf4d0fdf67f4d9c7a09d78f"
+    },
+    {
+      "file": "Data/Festivals/FestivalDates.json",
+      "sha256": "cef784184c2de9a91e0b6b3cd4e880bf4a8448008b1e58ffa496f85f92fb13e1"
+    },
+    {
+      "file": "Data/Festivals/spring13.json",
+      "sha256": "9da4037696ff227bc5a29179e0b61b7b7c21a7c29233a9afb48abd61877a109d"
+    },
+    {
+      "file": "Data/Festivals/spring24.json",
+      "sha256": "89ecc8dace4a4ca72bcbfb3555772fd60b1f9953fd5dc9ce50497248bfe71481"
+    },
+    {
+      "file": "Data/Festivals/summer11.json",
+      "sha256": "83740caba5c86ae6d5edf56f3e5468c786fa3630d419d21e53380a8ec5f5fd53"
+    },
+    {
+      "file": "Data/Festivals/summer28.json",
+      "sha256": "9958db446ba3457d2e34922cbab4b94dbf5a69f30d8c66e0d3af38f7517a1acf"
+    },
+    {
+      "file": "Data/Festivals/winter25.json",
+      "sha256": "a1c8435be0e846459a9f494652e7616e22d46fbf3511d79f750cd37dd01ff6be"
+    },
+    {
+      "file": "Data/Festivals/winter8.json",
+      "sha256": "c564c6c0f508d35bc90d9e0be083f30c67954e242324e6101d3e6b26f963f7c3"
+    },
+    {
+      "file": "Data/hats.json",
+      "sha256": "b8f8f210e99777f5a5a12785f4217a3d4fdf4d1bc810711b47423a3af5d8417a"
+    },
+    {
+      "file": "Data/mail.json",
+      "sha256": "3b0f9ec6fbe707679a8f42085781d90559fc57bebe9ea38a34321a888b36195a"
+    },
+    {
+      "file": "Data/Monsters.json",
+      "sha256": "7a5077b268b193f2116e2be0c9f4cdc41683188b8fdb212f8ca16cf48bd19074"
+    },
+    {
+      "file": "Data/NPCGiftTastes.json",
+      "sha256": "fcca936c5c6f32c497d550e0d4a300261842f1a76e2ae2744759a39a888a1c0e"
+    },
+    {
+      "file": "Data/Quests.json",
+      "sha256": "0848a6304681522044cf95c803c945d98d9636c85f9ba83c19f9049977b34ec7"
+    },
+    {
+      "file": "Data/SecretNotes.json",
+      "sha256": "75595c595f74f306703c7fadeaf18ea27cb1daf220aeab127728ec6ea861f391"
+    },
+    {
+      "file": "Data/TV/CookingChannel.json",
+      "sha256": "84f19080894ce4cad0bcb099be056ae9cae0149146e83e92be9c92f3258cbb42"
+    },
+    {
+      "file": "Data/TV/TipChannel.json",
+      "sha256": "1f5b1e4fb9464ca2ebe6f8cd91ccfe062cc9024873bd7a8f4c8fa001c49f6fcb"
+    },
+    {
+      "file": "export-report.json",
+      "sha256": "5b546b0085a4af0d0ce7e5215fdd7af6c33d4b3760b02db458f91f3eeb915d6c"
+    },
+    {
+      "file": "Strings/1_6_Strings.json",
+      "sha256": "0fa262b69a2a214171ca3887ec0bd08f23a81b11d6228aa56602d2f29c6de66e"
+    },
+    {
+      "file": "Strings/animationDescriptions.json",
+      "sha256": "b6ca113f421016d49b4f21f36867986f9725b8da53f185e8f584a3d48d25744b"
+    },
+    {
+      "file": "Strings/BigCraftables.json",
+      "sha256": "680164b2295b2ea4c2d43f7c2689f8db6b83b2e9f468bb154e2973f2abe2a824"
+    },
+    {
+      "file": "Strings/Buildings.json",
+      "sha256": "b5bed1ba077d20d957aea46d315bf0914458b731b72b2f7b1a3c86234e012329"
+    },
+    {
+      "file": "Strings/BundleNames.json",
+      "sha256": "0ea4451bbaaf468e0de51985cd4abed933fdd4f8e1898064deb3af4748610772"
+    },
+    {
+      "file": "Strings/Characters.json",
+      "sha256": "b4a2c8ed014dde77b5e6cfd5b3396a83eb48e2ba7a7063a7b310dfa85c2db3a6"
+    },
+    {
+      "file": "Strings/credits.json",
+      "sha256": "49a08c30ff542e73afffe2327ac3419896e024cfc4067ec8ba22633124e29711"
+    },
+    {
+      "file": "Strings/EnchantmentNames.json",
+      "sha256": "112b131328783b2e5c17be037c96c02a2fc6e001ae5f9a744e22b7b93220b3d6"
+    },
+    {
+      "file": "Strings/Events.json",
+      "sha256": "fa5ced27b9f5d802a7f5a5bc4a6744ef9900b9e7f322cd52a35750f95f20b154"
+    },
+    {
+      "file": "Strings/FarmAnimals.json",
+      "sha256": "ecd7ca6a52524d44822decdb8cb895fdbcf52ebbd3fa0dc5245bc81697450d44"
+    },
+    {
+      "file": "Strings/Furniture.json",
+      "sha256": "dd83ff0dc856df354476ead5484c064c71537ea2325503db10ab53c83f7fa34d"
+    },
+    {
+      "file": "Strings/Lexicon.json",
+      "sha256": "987ca5bc51e5dde14ecc52ab52d1c06b58171f90c64834fa7484b3409a4e5ad2"
+    },
+    {
+      "file": "Strings/Locations.json",
+      "sha256": "fb150efbdbd22a8c0c58c498725ae0acbf5356643c77a4b566fc389172fb7b37"
+    },
+    {
+      "file": "Strings/MovieConcessions.json",
+      "sha256": "91a8ae126827f6281ee58e24852668dbb23aef6d10f92977c237bd725e6dd70f"
+    },
+    {
+      "file": "Strings/MovieReactions.json",
+      "sha256": "1a560668ea7d3da7e74a896713e3493ae3fa74d4c186edc54ba79d821a4dda4e"
+    },
+    {
+      "file": "Strings/Movies.json",
+      "sha256": "9d0cdc0a2781a17d1f8b749b45ac24c71cc489d10980d918d1e48d3ee6459e1f"
+    },
+    {
+      "file": "Strings/Notes.json",
+      "sha256": "6713b6a789bafa81d4e29ecf1bb555da531b81ab6586793f1fa06e4df2ea350d"
+    },
+    {
+      "file": "Strings/NPCNames.json",
+      "sha256": "4ae623aecc0f5d00fe172fc3dcc99c3f931b0d15724d4192e649e39fedc47c8c"
+    },
+    {
+      "file": "Strings/Objects.json",
+      "sha256": "15855a434060828562c26111b90a2aae2caf6c2ed16e48925d2d468afb0c9933"
+    },
+    {
+      "file": "Strings/Pants.json",
+      "sha256": "caebb6fdb1847adfe1787dc945983b90e30d216167f68fedfda9e8ea6bf2d846"
+    },
+    {
+      "file": "Strings/Quests.json",
+      "sha256": "738951ca133a7ae366659be04d8c16105e58ee20aecccdfcf812e23c27013568"
+    },
+    {
+      "file": "Strings/schedules/Abigail.json",
+      "sha256": "d95760d73baf1a58210760a8f63262358a5a9119238195964995606abcd7bef4"
+    },
+    {
+      "file": "Strings/schedules/Alex.json",
+      "sha256": "1638d0f3ee993d6dcb618c285f71f069b3991f33df8619770b4db0d35e9d73f1"
+    },
+    {
+      "file": "Strings/schedules/Caroline.json",
+      "sha256": "e2381d13341c14905cd4d16b3063b714fa4845223f857851a465da96c64b3b35"
+    },
+    {
+      "file": "Strings/schedules/Clint.json",
+      "sha256": "f13566dfe090cdb9839d20eb9105821d6f78a48900e3ca14dd7336dd3d602d52"
+    },
+    {
+      "file": "Strings/schedules/Demetrius.json",
+      "sha256": "fb3480fa48e11d85a09535a5cfb9b76b1d10f1861e9a1aca03ef248641a1e786"
+    },
+    {
+      "file": "Strings/schedules/Elliott.json",
+      "sha256": "2b4dc2c9b168f982cba75e9d42537918654421ed7a3dd93f02420c8dcb42e3e9"
+    },
+    {
+      "file": "Strings/schedules/Emily.json",
+      "sha256": "3fdec7fc197cc21c65b04eb0df5607fe97141a6c2ed95c213ae393b5c9f9da14"
+    },
+    {
+      "file": "Strings/schedules/Evelyn.json",
+      "sha256": "7486b71f118a59ec094645c13b44a115b234fa916058d5688ec553bdd43683f7"
+    },
+    {
+      "file": "Strings/schedules/George.json",
+      "sha256": "16106c3f38db8db14fa0527b7713f8b22e35d1037c20ee955aaf0d0ff81b2f0b"
+    },
+    {
+      "file": "Strings/schedules/Gus.json",
+      "sha256": "18628c46555966376bf17cc6fab2c62282c49d12867b3553e5d7323b69a359be"
+    },
+    {
+      "file": "Strings/schedules/Haley.json",
+      "sha256": "d56cf67be006776010bff1c6ae0f806d15e16a68813ab3533d5f8610ab4406d3"
+    },
+    {
+      "file": "Strings/schedules/Harvey.json",
+      "sha256": "6cd00946eea03fe2d86e313512361f84f3129a9ca6a0cf5f0c23adbdb388e898"
+    },
+    {
+      "file": "Strings/schedules/Jas.json",
+      "sha256": "1ba13ace4a7035ee351c6e0d10373be5339280b42c15c5c6526fe6f142cd93d1"
+    },
+    {
+      "file": "Strings/schedules/Jodi.json",
+      "sha256": "7df680d3e2b39ebdf06bfe9c63cbe99f2cc6fe0859852a530428baf4ecc8bfb1"
+    },
+    {
+      "file": "Strings/schedules/Leah.json",
+      "sha256": "931887f157e43b811cc53b7d821359af1844cf20f5add9c98fed19cc6825649e"
+    },
+    {
+      "file": "Strings/schedules/Leo.json",
+      "sha256": "d25beb00fa558a9f0cb5ac361dad10fb6660a71089ef298aad7d7ac1731e1318"
+    },
+    {
+      "file": "Strings/schedules/Lewis.json",
+      "sha256": "aba6f5d9ff9d0214c116715d35f767c5da75de27a845bc74967064efbac8e256"
+    },
+    {
+      "file": "Strings/schedules/Linus.json",
+      "sha256": "c6cbbecb6581115f367a2a5abefb152364140f6df911679d387f750fd13f904a"
+    },
+    {
+      "file": "Strings/schedules/Marnie.json",
+      "sha256": "61149dc5114353d73d66907a3ad68bf6df1302ce4485f22736d0fba4a660cfe6"
+    },
+    {
+      "file": "Strings/schedules/Maru.json",
+      "sha256": "a15120abdb134d85c7696f8478358908f72f13638b9a0a6418beb939fdce52fe"
+    },
+    {
+      "file": "Strings/schedules/Pam.json",
+      "sha256": "d9b6e0196fba519ad0715f9883447b3de965be760bd135fbc4c30fe0f77008ca"
+    },
+    {
+      "file": "Strings/schedules/Penny.json",
+      "sha256": "c4ca65fea562c3e5215669da75f334a68752cd09aa794732455a2ad42e5c7260"
+    },
+    {
+      "file": "Strings/schedules/Pierre.json",
+      "sha256": "24b8e30aab4b2ec76e4807c4ca823287cc4c47587de6f4fefc043e015b5c4dcd"
+    },
+    {
+      "file": "Strings/schedules/Robin.json",
+      "sha256": "bbed6097569c12779ad16a18be1ee0f3c59afc16fec6daba25c7c082054cc823"
+    },
+    {
+      "file": "Strings/schedules/Sam.json",
+      "sha256": "84ac4d912bb96dfcf1868794c92323b10da22081e971a96af969fad0aed532f4"
+    },
+    {
+      "file": "Strings/schedules/Sandy.json",
+      "sha256": "1c69489ddfb056398615d411dfc622c1f0da50cf5b77395d7c8eb8cb19d1c133"
+    },
+    {
+      "file": "Strings/schedules/Sebastian.json",
+      "sha256": "ed9c393dec15a034b9d41aaeac70c79b8444a73efb4c916a5580ea1fb95656bc"
+    },
+    {
+      "file": "Strings/schedules/Shane.json",
+      "sha256": "509b389cad59c601007d899750bf4326cf26cfc0368919d40ea193e6eb808b9c"
+    },
+    {
+      "file": "Strings/schedules/Vincent.json",
+      "sha256": "f00364177546716e079d3c512ca2639e1f2351dcd3722f72a3b7be055b1753d6"
+    },
+    {
+      "file": "Strings/schedules/Willy.json",
+      "sha256": "ec16eae238e702e0c3342f87407b6217d16dfb40c4c5457a8a70bb743009d003"
+    },
+    {
+      "file": "Strings/Shirts.json",
+      "sha256": "2525b9155885add12a166e15d70de0f9bbe2144c09184de5d38925cc196cb183"
+    },
+    {
+      "file": "Strings/SimpleNonVillagerDialogues.json",
+      "sha256": "3f792aa4a2cfa268aa65b389a9a5241236b184fd4f84bf8ad5bb7d1d458c5486"
+    },
+    {
+      "file": "Strings/SpecialOrderStrings.json",
+      "sha256": "a188f490fb3bb1caa79b47374c61d7103d09e1966c2e3aaac6ce238112775e6d"
+    },
+    {
+      "file": "Strings/SpeechBubbles.json",
+      "sha256": "c67ad41f100464d07506db64510d04b5630b112214c99924be1f297a9e08f14d"
+    },
+    {
+      "file": "Strings/StringsFromCSFiles.json",
+      "sha256": "5c6db0765ea4d0c51d60d85cef92bd39d6e2c34624ed0cc2e5966e56223b466c"
+    },
+    {
+      "file": "Strings/StringsFromMaps.json",
+      "sha256": "8e20465e768259f58f89be4a9695176803f6363b8783c21064f8a9e1b24584b6"
+    },
+    {
+      "file": "Strings/Tools.json",
+      "sha256": "8e026bbac1a55d374a27c6a650b34ef0fbc00a94eb8fd06791a9f3f2b5082e96"
+    },
+    {
+      "file": "Strings/UI.json",
+      "sha256": "b96f1592ff01c881d01e1c5bec85629c41f90a43a9574a9de72a5025a1ab4621"
+    },
+    {
+      "file": "Strings/Weapons.json",
+      "sha256": "eedd78c0a8b27c84becbac62da1b9db1170084bedb3688b6c1e42592d5204c18"
+    },
+    {
+      "file": "Strings/WorldMap.json",
+      "sha256": "9be99212ba9c6300ccde3cfa05e23d6e48a9e12252f36abf1ad80b2323640c4b"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Stardew Valley 3DS Việt hóa 1.0
+
+Game: ConcernedApe / Eric Barone.
+Port 3DS: gonzalo-araoz, SV3DS-releases.
+Bản dịch PC: Kou & Luxanna, Kou.ViethoaSV 1.6.1.
+Chuyển thể, chữ bổ sung và bộ công cụ: Votri Valley.
+
+Bộ Windows chỉ gồm công cụ, mã vá, thông tin đối chiếu và giấy phép thành phần.
+Không kèm game, DLL thương mại, font hoặc bộ dịch PC.
+Người dùng tự cung cấp game PC và bộ dịch; công cụ tải port từ nguồn chính thức.
+Không đưa BO_CHEP_THE (chứa dữ liệu game đã ghép) lên GitHub hoặc chia sẻ lại.
+Xem Support/Notices trong ZIP để biết giấy phép Python, Pillow, PyInstaller,
+Tcl/Tk, .NET và các thành phần đi kèm.

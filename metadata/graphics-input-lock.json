@@ -1,0 +1,26 @@
+[
+  {
+    "file": "Intro-original-raw.xnb",
+    "sha256": "6e489c92e7850072fc811cbe61497ca6ace69ce26d9544d3242a2edb8895efed"
+  },
+  {
+    "file": "jojacorps-original-raw.xnb",
+    "sha256": "130db00143b163255b48d640183ba100d527adcde87b1975227b41066e7b5690"
+  },
+  {
+    "file": "raw-mod-assets/Minigames/Intro_vi.xnb",
+    "sha256": "99321dacb3092e0de148ab9abce5942148bcfb5b2ed62dfade067801f9ca1446"
+  },
+  {
+    "file": "raw-mod-assets/Minigames/jojacorps_vi.xnb",
+    "sha256": "18133c4c0b789d045ebf18417e468c95953981bba62f0020ea330912b27c3eda"
+  },
+  {
+    "file": "TitleButtons-original-raw.xnb",
+    "sha256": "441d42fef068bae39a758b045699696f1300028fab77c5749efcf0147bf75674"
+  },
+  {
+    "file": "raw-mod-assets/Minigames/TitleButtons_vi.xnb",
+    "sha256": "16e9e993d50ebcdb992d09739a1aedee41dce52176f00b640ef158c49c11180a"
+  }
+]

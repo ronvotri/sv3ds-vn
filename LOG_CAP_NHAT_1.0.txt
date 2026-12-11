@@ -1,0 +1,19 @@
+STARDEW VALLEY 3DS VIỆT HÓA 1.0 — 12/12/2026
+
+- Hoàn tất 1.373 chuỗi giao diện đã kiểm kê; không còn chuỗi Anh dự phòng.
+- Ghép 177 tập văn bản từ bộ dịch PC do người dùng cung cấp.
+- Sửa 84 mục bị giữ nguyên vì lỗi mã hội thoại/nhánh trả lời.
+- Bổ sung các câu Anh sót trong hội thoại, sự kiện và nhãn ghi công.
+- Chỉ tăng chữ hội thoại NPC; giữ cỡ chữ menu, tên NPC và các phần khác.
+- Giữ logo và nền menu khi ghép ảnh Việt; rút gọn tên loại nông trại.
+- Bộ Windows một nút tự nhận nguồn, tải port và kiểm phiên bản/hash.
+- Chép đè bộ mới sẽ yêu cầu chuyển đổi lại dữ liệu; không chứa hoặc thay save.
+
+Nền: SV3DS 0.1.212 / data 168; PC 1.6.15.24356; Kou.ViethoaSV 1.6.1.
+Kiểm tra: 13 test công cụ đạt; EXE tạo bộ thành công; 177 tập đọc lại khớp.
+Đã quan sát menu, tạo nhân vật, hội thoại NPC và ngày 2 trên Azahar 2126.2.
+Người dùng đã chấp nhận lượt chơi thử. Chưa xác nhận riêng lượt tải lại save,
+chưa chơi xuyên suốt toàn bộ nội dung và chưa thử trên máy 3DS thật.
+
+Game: ConcernedApe. Port: gonzalo-araoz. Nguồn dịch: Kou & Luxanna.
+Chuyển thể và công cụ: Votri Valley. Bộ chia sẻ không kèm game hoặc bộ dịch PC.

@@ -1,0 +1,12 @@
+work/
+reference/
+DELIVERY/
+**/bin/
+**/obj/
+*.xnb
+*.cia
+*.3dsx
+__pycache__/
+BO_CHEP_THE*/
+OUTPUT-*/
+*.spec

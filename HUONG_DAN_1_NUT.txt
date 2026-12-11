@@ -1,0 +1,17 @@
+STARDEW 3DS VIỆT HÓA 1.0 — WINDOWS MỘT NÚT
+
+1. Giải nén toàn bộ ZIP, mở TAO_GAME_VIET_HOA.exe.
+2. Chọn thư mục game PC 1.6.15 và bộ dịch Kou & Luxanna 1.6.1.
+   Máy có sẵn ở vị trí quen thuộc sẽ được tự điền. Không cần cài Python/SMAPI.
+3. Bấm TẠO BỘ CHÉP THẺ, chờ báo xong.
+4. Chép thư mục 3ds trong BO_CHEP_THE vào gốc thẻ SD.
+5. Mở Homebrew Launcher -> sdv3ds; chọn Tiếng Việt ở ô Russian/Русский,
+   bật âm thanh, bấm A. Cắm sạc và chờ chuyển đổi lần đầu.
+
+Cần 3DS đã có Homebrew Launcher; nên chừa ít nhất 2 GB trống trên thẻ.
+Không xóa save đang có. Bộ này xuất 3DSX, chưa có CIA Việt hóa.
+Không tự cập nhật port trong game: bản mới cần được rà rồi áp lại patch.
+Bộ công cụ không kèm game/bộ dịch; dùng bản PC và bộ dịch bạn tự có.
+Nguồn dịch: Kou & Luxanna. Chuyển thể/công cụ: Votri Valley.
+Đã kiểm tra trên giả lập; chưa kiểm tra máy thật và chưa chơi xuyên suốt.
+Chỉ chia sẻ ZIP công cụ; BO_CHEP_THE tạo ra chứa dữ liệu game, không đăng lại.
